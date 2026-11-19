@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Bookings | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <section class="section" style="padding-top:48px;">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Ticket Wallet &amp; History</span>
+          <h1 class="section-title">My Bookings</h1>
+          <p class="section-subtitle">View your recent demo reservations, digital QR passes, and past screening history.</p>
+        </div>
+        <a href="showtimes.html" class="btn btn-primary">+ New Booking</a>
+      </div>
+
+      <div id="myBookingsContainer" style="display:flex;flex-direction:column;gap:16px;margin-bottom:44px;"></div>
+
+      <div class="grid-2">
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-93.png" alt="Moviegoers enjoying a film with confirmed mobile booking pass" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Active Mobile Passes</h3>
+            <p class="card-desc">Every demo reservation completed on this browser appears automatically above for quick gate check-in.</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-53.png" alt="Close-up of a printed classic cinema ticket stub" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Past Screening Archive</h3>
+            <p class="card-desc">Prefer a physical keepsake? Print your ticket at any Cinevex lobby kiosk using your booking reference.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const box = document.getElementById('myBookingsContainer');
+      const saved = window.CinevexBooking?.getBookingsHistory() || [];
+      const fallback = [
+        {
+          ref: 'CNV-720144 (Sample)',
+          movieTitle: 'Singularity',
+          theatre: 'Cinevex Grand Atrium Flagship',
+          date: '2026-11-22',
+          time: '07:15 PM',
+          format: 'IMAX',
+          seats: ['E4 (recliner)', 'E5 (recliner)'],
+          grandTotal: 58.24
+        }
+      ];
+      const list = saved.length ? saved : fallback;
+      box.innerHTML = list.map((r) => `
+        <div class="card" style="padding:22px;display:flex;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+          <div>
+            <span class="badge badge-red">${r.format}</span>
+            <span class="badge badge-gold">${r.ref}</span>
+            <h3 style="margin-top:8px;">${r.movieTitle}</h3>
+            <p class="text-muted" style="font-size:0.9rem;">${r.theatre} &bull; ${r.date} at ${r.time}</p>
+            <p class="text-muted" style="font-size:0.86rem;">Seats: ${r.seats.join(', ')}</p>
+          </div>
+          <div style="text-align:end;">
+            <div style="font-size:1.3rem;font-weight:800;margin-bottom:8px;">$${Number(r.grandTotal).toFixed(2)}</div>
+            <a href="booking-confirmation.html" class="btn btn-outline btn-sm">View QR Pass</a>
+          </div>
+        </div>
+      `).join('');
+    });
+  </script>
+</body>
+</html>

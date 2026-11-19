@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Showtimes &amp; Online Booking | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="images/image-44.png" alt="Circular silver Cinevex multiplex box office and digital showtime displays">
+      <div class="page-hero-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="badge badge-red hero-animate-1">Demo Online Ticketing</span>
+        <h1 class="hero-animate-2">SHOWTIMES &amp; ONLINE BOOKING</h1>
+        <p class="hero-animate-3">
+          Select your movie, multiplex location, date, and showtime below—then proceed to interactive seat selection.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MULTI-STEP BOOKING BUILDER -->
+  <section class="section">
+    <div class="container">
+      <div class="booking-stepper">
+        <span class="step-pill active">1. Movie</span>
+        <span class="step-pill active">2. Theatre</span>
+        <span class="step-pill active">3. Date &amp; Time</span>
+        <span class="step-pill">4. Seat Selection</span>
+        <span class="step-pill">5. Summary &amp; Demo Pay</span>
+        <span class="step-pill">6. QR Ticket</span>
+      </div>
+
+      <div class="grid-2" style="align-items:stretch;">
+        <div class="card reveal" style="padding:26px;height:100%;justify-content:space-between;">
+          <h2 style="font-size:1.45rem;margin-bottom:18px;">Pick Your Movie, Theatre &amp; Showtime</h2>
+
+          <!-- Step 1: Select Movie -->
+          <div class="form-group">
+            <label class="form-label" for="bkMovie">Step 1 — Select Movie</label>
+            <select id="bkMovie" class="form-control">
+              <option value="bullet-horizon">Bullet Horizon (Action / Sci-Fi • 2h 18m)</option>
+              <option value="singularity">Singularity (Sci-Fi / Drama • 2h 24m)</option>
+              <option value="secret-in-their-eyes">Secret in Their Eyes (Mystery / Thriller • 1h 58m)</option>
+              <option value="2067">2067 (Sci-Fi / Adventure • 2h 06m)</option>
+              <option value="raging-fire">Raging Fire (Action / Crime • 2h 08m)</option>
+              <option value="rubikon">Rubikon (Sci-Fi / Survival • 1h 52m)</option>
+              <option value="on-the-hunt">On the Hunt (Action / Thriller • 2h 12m)</option>
+            </select>
+          </div>
+
+          <!-- Step 2: Select Theatre -->
+          <div class="form-group">
+            <label class="form-label" for="bkTheatre">Step 2 — Select Theatre Location</label>
+            <select id="bkTheatre" class="form-control">
+              <option value="Cinevex Grand Atrium Flagship">Cinevex Grand Atrium Flagship (IMAX Laser • Atmos)</option>
+              <option value="Cinevex Westquay Luxe">Cinevex Westquay Luxe (4K Laser • Couple Loungers)</option>
+              <option value="Cinevex Ultra Screens">Cinevex Ultra Screens (RealD 3D • Dolby Vision)</option>
+            </select>
+          </div>
+
+          <!-- Step 3: Select Date & Format -->
+          <div class="grid-2" id="bkDateFormatGrid" style="gap:14px;">
+            <div class="form-group">
+              <label class="form-label" for="bkDate">Step 3 — Date</label>
+              <input type="date" id="bkDate" class="form-control" value="2026-11-20">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bkFormat">Screen Format</label>
+              <select id="bkFormat" class="form-control">
+                <option value="IMAX">IMAX Laser</option>
+                <option value="Dolby Atmos">Dolby Atmos</option>
+                <option value="RealD 3D">RealD 3D</option>
+                <option value="2D">2D Signature</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-bottom:22px;">
+            <div class="form-label" style="margin-bottom:10px;">Select Showtime</div>
+            <div style="display:flex;flex-wrap:wrap;gap:9px;" id="bkTimes">
+              <button type="button" class="btn btn-outline btn-sm bk-time" data-time="10:30 AM">10:30 AM</button>
+              <button type="button" class="btn btn-outline btn-sm bk-time" data-time="01:45 PM">01:45 PM</button>
+              <button type="button" class="btn btn-outline btn-sm bk-time" data-time="04:30 PM">04:30 PM</button>
+              <button type="button" class="btn btn-primary btn-sm bk-time" data-time="07:15 PM">07:15 PM</button>
+              <button type="button" class="btn btn-outline btn-sm bk-time" data-time="10:00 PM">10:00 PM</button>
+            </div>
+          </div>
+
+          <a href="seat-selection.html" id="bkProceedSeats" class="btn btn-primary btn-lg" style="width:100%;">Choose Your Seats &rarr;</a>
+        </div>
+
+        <div class="card reveal" style="height:100%;">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-77.png" alt="Mobile showtime and seat selection app interface" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge badge-gold" style="align-self:flex-start;">Live Demo Flow</span>
+            <h3 class="card-title">Instant Seat Map &amp; Digital Pass</h3>
+            <p class="card-desc">Your chosen movie, theatre, date, and showtime are carried directly into our interactive auditorium seat map.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOX OFFICE & DIGITAL TICKETING HIGHLIGHTS (4 CARDS) -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Ticketing Convenience</span>
+          <h2 class="section-title">Ways to Book &amp; Check In</h2>
+        </div>
+      </div>
+
+      <div class="grid-4 stagger-grid">
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-95.png" alt="Express self-check-in digital ticket kiosks" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Express Kiosk Check-In</h3>
+            <p class="card-desc">Tap your booking reference at our lobby kiosks for instant thermal ticket printing.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-48.png" alt="Main cinema box office with live showtime boards" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Box Office Concierge</h3>
+            <p class="card-desc">Friendly guest specialists ready to assist with group seating and accessibility requests.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-78.png" alt="Mobile seat and format selector interface" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Mobile Seat Selector</h3>
+            <p class="card-desc">Compare Regular, Premium, Recliner, and Couple rows from any smartphone.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-102.png" alt="Instant mobile digital checkout and order summary screens" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Instant Digital Checkout</h3>
+            <p class="card-desc">Combine tickets and concession combos into one streamlined digital QR pass.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION 1: LIVE FORMAT & AUDITORIUM SCHEDULE MATRIX -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Auditorium Availability</span>
+          <h2 class="section-title">Today's Live Format Schedule</h2>
+          <p class="section-subtitle">Compare real-time seat availability across IMAX Laser, Dolby Atmos, and RealD 3D halls.</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;min-width:640px;text-align:start;">
+          <thead>
+            <tr style="background:var(--bg-elevated);border-bottom:1px solid var(--border-strong);">
+              <th style="padding:16px 20px;font-family:var(--font-display);">Hall &amp; Format</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Featured Film</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Next Showtimes</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Status</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border-subtle);">
+              <td style="padding:16px 20px;"><strong>Hall 1 &bull; IMAX Laser</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">Bullet Horizon</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">01:45 PM &bull; 07:15 PM &bull; 10:00 PM</td>
+              <td style="padding:16px 20px;"><span class="badge badge-gold">34 Seats Left</span></td>
+              <td style="padding:16px 20px;"><a href="seat-selection.html" class="btn btn-primary btn-sm">Select Seats</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-subtle);">
+              <td style="padding:16px 20px;"><strong>Hall 2 &bull; Dolby Atmos</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">Singularity</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">10:30 AM &bull; 04:30 PM &bull; 07:15 PM</td>
+              <td style="padding:16px 20px;"><span class="badge badge-red">Filling Fast</span></td>
+              <td style="padding:16px 20px;"><a href="seat-selection.html" class="btn btn-primary btn-sm">Select Seats</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-subtle);">
+              <td style="padding:16px 20px;"><strong>Hall 3 &bull; RealD 3D</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">2067</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">11:15 AM &bull; 02:30 PM &bull; 06:45 PM</td>
+              <td style="padding:16px 20px;"><span class="badge badge-neutral">52 Seats Left</span></td>
+              <td style="padding:16px 20px;"><a href="seat-selection.html" class="btn btn-outline btn-sm">Select Seats</a></td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;"><strong>Hall 4 &bull; VIP Recliners</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">On the Hunt</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">04:30 PM &bull; 07:15 PM &bull; 09:45 PM</td>
+              <td style="padding:16px 20px;"><span class="badge badge-gold">In-Seat Dining</span></td>
+              <td style="padding:16px 20px;"><a href="seat-selection.html" class="btn btn-outline btn-sm">Select Seats</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION 2: SEAT TIERS & PRICING BREAKDOWN -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Transparent Pricing</span>
+          <h2 class="section-title">Seating Tiers &amp; Ticket Rates</h2>
+          <p class="section-subtitle">Choose the comfort level that suits your night out—every tier includes digital QR gate entry.</p>
+        </div>
+      </div>
+
+      <div class="grid-4 stagger-grid">
+        <div class="card reveal" style="padding:26px;border-top:3px solid var(--border-strong);">
+          <span class="badge badge-neutral" style="align-self:flex-start;">Rows A–B</span>
+          <h3 style="margin-top:12px;">Regular</h3>
+          <div style="font-family:var(--font-display);font-size:2rem;font-weight:800;margin-block:8px;">$14</div>
+          <p class="card-desc">Ergonomic stadium seating with unobstructed screen sightlines and cupholders.</p>
+        </div>
+        <div class="card reveal" style="padding:26px;border-top:3px solid var(--gold-accent);">
+          <span class="badge badge-gold" style="align-self:flex-start;">Rows C–D</span>
+          <h3 style="margin-top:12px;">Premium</h3>
+          <div style="font-family:var(--font-display);font-size:2rem;font-weight:800;margin-block:8px;color:var(--gold-accent);">$19</div>
+          <p class="card-desc">Acoustic sweet-spot center rows with wider cushioned seats and extra legroom.</p>
+        </div>
+        <div class="card reveal" style="padding:26px;border-top:3px solid var(--red-primary);">
+          <span class="badge badge-red" style="align-self:flex-start;">Row E</span>
+          <h3 style="margin-top:12px;">VIP Recliner</h3>
+          <div style="font-family:var(--font-display);font-size:2rem;font-weight:800;margin-block:8px;color:var(--red-accent);">$26</div>
+          <p class="card-desc">Heated motorized leather loungers with swivel dining trays and in-seat service.</p>
+        </div>
+        <div class="card reveal" style="padding:26px;border-top:3px solid var(--gold-accent);">
+          <span class="badge badge-gold" style="align-self:flex-start;">Row F (2 Guests)</span>
+          <h3 style="margin-top:12px;">Couple Lounger</h3>
+          <div style="font-family:var(--font-display);font-size:2rem;font-weight:800;margin-block:8px;">$48</div>
+          <p class="card-desc">Extra-wide twin daybed lounger with privacy divider and priority concierge entry.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW SECTION 3: GATE ENTRY & BOOKING GUIDELINES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Before You Arrive</span>
+          <h2 class="section-title">Express Check-In &amp; Auditorium Guidelines</h2>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="card reveal" style="padding:26px;">
+          <span class="badge badge-red" style="align-self:flex-start;margin-bottom:10px;">Arrival Tip</span>
+          <h3 style="margin-bottom:8px;">Arrive 15 Minutes Early</h3>
+          <p class="card-desc">Scan your mobile QR pass at the auditorium doors 15 minutes prior to feature start, or tap your reference number at any express kiosk.</p>
+        </div>
+        <div class="card reveal" style="padding:26px;">
+          <span class="badge badge-gold" style="align-self:flex-start;margin-bottom:10px;">3D &amp; Accessibility</span>
+          <h3 style="margin-bottom:8px;">3D Eyewear &amp; Assistive Audio</h3>
+          <p class="card-desc">Sanitized RealD 3D glasses are distributed at the hall entrance. Closed-captioning and assistive listening headsets are available at the concierge desk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const saved = window.CinevexBooking?.getBooking();
+      const movieSel = document.getElementById('bkMovie');
+      const theatreSel = document.getElementById('bkTheatre');
+      const dateInp = document.getElementById('bkDate');
+      const fmtSel = document.getElementById('bkFormat');
+      if (saved) {
+        if (saved.movieId) movieSel.value = saved.movieId;
+        if (saved.theatre) theatreSel.value = saved.theatre;
+        if (saved.date) dateInp.value = saved.date;
+        if (saved.format) fmtSel.value = saved.format;
+      }
+
+      let chosenTime = saved?.time || '07:15 PM';
+      document.querySelectorAll('.bk-time').forEach((btn) => {
+        if (btn.dataset.time === chosenTime) {
+          btn.classList.remove('btn-outline');
+          btn.classList.add('btn-primary');
+        } else {
+          btn.classList.remove('btn-primary');
+          btn.classList.add('btn-outline');
+        }
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.bk-time').forEach((b) => {
+            b.classList.remove('btn-primary');
+            b.classList.add('btn-outline');
+          });
+          btn.classList.remove('btn-outline');
+          btn.classList.add('btn-primary');
+          chosenTime = btn.dataset.time;
+        });
+      });
+
+      document.getElementById('bkProceedSeats')?.addEventListener('click', () => {
+        const movieId = movieSel.value;
+        const movieTitle = movieSel.options[movieSel.selectedIndex].text.split(' (')[0];
+        window.CinevexBooking?.saveBooking({
+          movieId,
+          movieTitle,
+          theatre: theatreSel.value,
+          date: dateInp.value || '2026-11-20',
+          format: fmtSel.value,
+          time: chosenTime
+        });
+      });
+    });
+  </script>
+</body>
+</html>

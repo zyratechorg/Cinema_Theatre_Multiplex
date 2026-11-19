@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Cinevex | Redefining the Cinema Experience</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="images/image-71.png" alt="Illuminated modern glass multiplex exterior at twilight">
+      <div class="page-hero-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="badge badge-red hero-animate-1">About Cinevex Multiplex</span>
+        <h1 class="hero-animate-2">REDEFINING THE CINEMA EXPERIENCE</h1>
+        <p class="hero-animate-3">
+          Architectural landmarks, reference-grade projection, and warm hospitality designed to turn every screening into an occasion.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAILY MULTIPLEX SCHEDULE (INFINITY LOOP 1-5) -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Daily Multiplex Schedule</span>
+          <h2 class="section-title">When Our Theatre Opens &amp; Daily Rhythm</h2>
+          <p class="section-subtitle">From morning laser calibration to midnight IMAX premieres, here is how every day unfolds at Cinevex.</p>
+        </div>
+      </div>
+
+      <div class="infinity-stage reveal" id="infinitySchedule">
+        <svg class="infinity-svg" viewBox="0 0 1000 420" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="infGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#A91525"/>
+              <stop offset="30%" stop-color="#D92332"/>
+              <stop offset="50%" stop-color="#F04452"/>
+              <stop offset="75%" stop-color="#D6B36A"/>
+              <stop offset="100%" stop-color="#D92332"/>
+            </linearGradient>
+            <filter id="infGlow" x="-15%" y="-15%" width="130%" height="130%">
+              <feGaussianBlur stdDeviation="8" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+          </defs>
+          <!-- Infinity Ribbon -->
+          <path d="M500,235 C390,115 260,85 165,135 C75,182 75,308 165,355 C260,405 390,355 500,235 C610,115 740,85 835,135 C925,182 925,308 835,355 C740,405 610,355 500,235 Z"
+                stroke="url(#infGrad)" stroke-width="26" stroke-linecap="round" filter="url(#infGlow)" opacity="0.92"/>
+          <path d="M500,235 C390,115 260,85 165,135 C75,182 75,308 165,355 C260,405 390,355 500,235 C610,115 740,85 835,135 C925,182 925,308 835,355 C740,405 610,355 500,235 Z"
+                stroke="#FFFFFF" stroke-width="2.5" stroke-opacity="0.45" stroke-linecap="round"/>
+          <!-- Glowing dots on loop -->
+          <circle cx="165" cy="355" r="8" fill="#FFFFFF" stroke="#D92332" stroke-width="3"/>
+          <circle cx="260" cy="108" r="8" fill="#FFFFFF" stroke="#D92332" stroke-width="3"/>
+          <circle cx="500" cy="235" r="9" fill="#FFFFFF" stroke="#F04452" stroke-width="3"/>
+          <circle cx="740" cy="108" r="8" fill="#FFFFFF" stroke="#D6B36A" stroke-width="3"/>
+          <circle cx="835" cy="355" r="8" fill="#FFFFFF" stroke="#D92332" stroke-width="3"/>
+        </svg>
+
+        <button type="button" class="inf-node-card inf-n1 active" data-inf-step="0">
+          <span class="inf-node-num">1</span>
+          <span class="inf-node-time">9:00 AM</span>
+          <span class="inf-node-label">Laser &amp; Audio Prep</span>
+        </button>
+
+        <button type="button" class="inf-node-card inf-n2" data-inf-step="1">
+          <span class="inf-node-num">2</span>
+          <span class="inf-node-time">9:30 AM</span>
+          <span class="inf-node-label">Doors &amp; Box Office</span>
+        </button>
+
+        <button type="button" class="inf-node-card inf-n3" data-inf-step="2">
+          <span class="inf-node-num">3</span>
+          <span class="inf-node-time">10:30 AM</span>
+          <span class="inf-node-label">Morning Matinees</span>
+        </button>
+
+        <button type="button" class="inf-node-card inf-n4" data-inf-step="3">
+          <span class="inf-node-num">4</span>
+          <span class="inf-node-time">6:00 PM</span>
+          <span class="inf-node-label">Prime IMAX Shows</span>
+        </button>
+
+        <button type="button" class="inf-node-card inf-n5" data-inf-step="4">
+          <span class="inf-node-num">5</span>
+          <span class="inf-node-time">10:00 PM</span>
+          <span class="inf-node-label">Midnight Encores</span>
+        </button>
+      </div>
+
+      <div class="inf-detail-bar reveal" id="infDetailBar">
+        <span class="badge badge-red" id="infDetailBadge">Step 1 &bull; 9:00 AM</span>
+        <h3 id="infDetailTitle" style="margin-top:8px;font-size:1.15rem;">Projection &amp; Acoustic Calibration</h3>
+        <p id="infDetailDesc" class="card-desc" style="margin-top:4px;">Engineers verify 4K RGB laser luminance, Dolby Atmos speaker arrays, and auditorium climate before doors open.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. COMPANY INTRODUCTION -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div class="reveal">
+          <span class="section-eyebrow">Company Introduction</span>
+          <h2 class="section-title" style="margin-bottom:16px;">An International Standard in Modern Exhibition</h2>
+          <div class="red-accent-bar" style="margin-bottom:18px;"></div>
+          <p class="card-desc" style="margin-bottom:14px;">
+            Cinevex Multiplex was founded on a simple conviction: streaming at home can never replace the collective electricity of a packed theatre, a towering laser screen, and precision-tuned surround sound.
+          </p>
+          <p class="card-desc">
+            Across our flagship entertainment complexes, we unite bold contemporary architecture with ergonomic auditorium design, contactless digital ticketing, and chef-led dining.
+          </p>
+        </div>
+        <div class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-72.png" alt="Contemporary architectural multiplex facade surrounded by landscaped greenery" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. OUR STORY & BACKGROUND + 3. MISSION & VISION -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-81.png" alt="Classic 35mm cinema projector casting a golden light beam in projection booth" loading="lazy">
+          </div>
+        </div>
+        <div class="reveal">
+          <span class="section-eyebrow">Our Story &amp; Heritage</span>
+          <h2 class="section-title" style="margin-bottom:16px;">From Classic Celluloid Craft to Dual-Laser Mastery</h2>
+          <p class="card-desc" style="margin-bottom:20px;">
+            Born from a passion for theatrical projectionists who treated every reel with reverence, Cinevex honors cinema's golden heritage while pioneering next-generation exhibition technology.
+          </p>
+          <div class="grid-2" style="gap:16px;">
+            <div style="padding:18px;border-radius:12px;background:var(--bg-card);border:1px solid var(--border-subtle);">
+              <span class="badge badge-red" style="margin-bottom:8px;">Our Mission</span>
+              <p class="card-desc">Deliver unforgettable sight, sound, and comfort for every guest—making great cinema accessible, seamless, and inspiring.</p>
+            </div>
+            <div style="padding:18px;border-radius:12px;background:var(--bg-card);border:1px solid var(--border-subtle);">
+              <span class="badge badge-gold" style="margin-bottom:8px;">Our Vision</span>
+              <p class="card-desc">Set the global benchmark for sustainable, technologically advanced multiplexes that anchor vibrant cultural districts.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CINEMA EXPERTISE & TECHNOLOGY -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div class="reveal">
+          <span class="section-eyebrow">Cinema Expertise &amp; Technology</span>
+          <h2 class="section-title" style="margin-bottom:16px;">Precision Projection &amp; Acoustic Engineering</h2>
+          <p class="card-desc" style="margin-bottom:18px;">
+            Every Cinevex screen is calibrated by certified cinema engineers using spectroradiometers and multi-point acoustic arrays. Whether screening a 70mm-inspired epic or an intimate independent drama, luminance, contrast, and dialogue clarity remain uncompromising.
+          </p>
+          <ul style="display:flex;flex-direction:column;gap:10px;color:var(--text-secondary);font-size:0.94rem;">
+            <li>&bull; <strong>Dual 4K RGB Laser:</strong> 60,000+ lumens of uniform, speckle-free brightness.</li>
+            <li>&bull; <strong>Dolby Atmos &amp; DTS:X:</strong> Up to 64 independent spatial audio channels.</li>
+            <li>&bull; <strong>Acoustic Isolation:</strong> Floating concrete slabs prevent sound bleed between halls.</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-101.png" alt="Precision cinema projector casting beam through atmospheric theatre haze" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PREMIUM THEATRE FACILITIES (4 CARDS) -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Our Venues</span>
+          <h2 class="section-title">Premium Theatre Facilities</h2>
+          <p class="section-subtitle">Purpose-built architectural destinations combining multi-screen capacity with boutique comfort.</p>
+        </div>
+      </div>
+
+      <div class="grid-4 stagger-grid">
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-74.png" alt="Illuminated flagship multiplex facade at night" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Flagship Multiplexes</h3>
+            <p class="card-desc">12-to-18 screen entertainment hubs anchored by giant IMAX Laser auditoriums.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-75.png" alt="Curved modern architectural cinema building at dusk" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Architectural Acoustics</h3>
+            <p class="card-desc">Sculpted facades and isolated auditorium shells built for pure acoustic fidelity.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-76.png" alt="Red and pink carpet multiplex premiere entrance" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Premiere-Ready Venues</h3>
+            <p class="card-desc">Dedicated arrival plazas designed for gala premieres, festivals, and fan events.</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-73.png" alt="Warm golden-lit community cinema complex exterior" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Community Landmarks</h3>
+            <p class="card-desc">Accessible parking, EV charging, and family dining integrated into every location.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. COMMITMENT TO MOVIEGOERS & 7. WHY CHOOSE US -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div class="reveal">
+          <span class="section-eyebrow">Our Commitment</span>
+          <h2 class="section-title" style="margin-bottom:16px;">Built Around Comfort, Accessibility &amp; Joy</h2>
+          <p class="card-desc" style="margin-bottom:16px;">
+            Great cinema belongs to everyone. Every auditorium features step-free wheelchair-accessible seating companions, closed-captioning &amp; assistive listening systems, sensory-friendly morning screenings, and spotless guest lounges.
+          </p>
+          <a href="showtimes.html" class="btn btn-primary">Explore Today's Showtimes</a>
+        </div>
+        <div class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-67.png" alt="Diverse moviegoers relaxing comfortably in plush cinema recliners" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const steps = [
+        { badge: 'Step 1 • 9:00 AM', title: 'Projection & Acoustic Calibration', desc: 'Engineers verify 4K RGB laser luminance, Dolby Atmos speaker arrays, and auditorium climate before doors open.' },
+        { badge: 'Step 2 • 9:30 AM', title: 'Box Office & Lobby Doors Open', desc: 'Express digital kiosks, concierge desks, and gourmet concessions counters welcome our first guests of the day.' },
+        { badge: 'Step 3 • 10:30 AM', title: 'Early Bird & Family Matinees', desc: 'First feature screenings begin, including 25%-off morning matinees and sensory-friendly family auditoriums.' },
+        { badge: 'Step 4 • 6:00 PM', title: 'Prime Evening & IMAX Premieres', desc: 'Peak evening atmosphere with heated VIP recliners, in-seat dining service, and flagship IMAX Laser shows.' },
+        { badge: 'Step 5 • 10:00 PM – 1:00 AM', title: 'Late-Night & Midnight Screenings', desc: 'Final night shows, fan marathons, and post-screening deep sanitization to prepare for tomorrow’s slate.' }
+      ];
+      const nodes = document.querySelectorAll('#infinitySchedule .inf-node-card');
+      const badgeEl = document.getElementById('infDetailBadge');
+      const titleEl = document.getElementById('infDetailTitle');
+      const descEl = document.getElementById('infDetailDesc');
+      nodes.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const i = Number(btn.getAttribute('data-inf-step'));
+          nodes.forEach((n, idx) => n.classList.toggle('active', idx === i));
+          if (badgeEl) badgeEl.textContent = steps[i].badge;
+          if (titleEl) titleEl.textContent = steps[i].title;
+          if (descEl) descEl.textContent = steps[i].desc;
+        });
+      });
+    });
+  </script>
+</body>
+</html>

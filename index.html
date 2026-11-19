@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinevex Multiplex | Your Next Movie Experience Starts Here</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <!-- SECTION 1: CINEMATIC HERO WITH IMAGE-6 BACKGROUND & SLANTED SHOWCASE PANELS -->
+  <section class="hero-cine">
+    <div class="hero-cine-bg">
+      <img src="images/image-6.png" alt="Cinevex Red-Lit IMAX Laser Auditorium">
+      <div class="hero-cine-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="hero-cine-grid">
+        <div class="hero-cine-content">
+          <span class="badge badge-red hero-animate-1">IMAX Laser &bull; Dolby Atmos &bull; VIP Recliners</span>
+          <h1 class="hero-title hero-animate-2">YOUR NEXT MOVIE EXPERIENCE STARTS HERE</h1>
+          <p class="hero-lead hero-animate-3">
+            Discover the latest blockbusters, explore premium screens and reserve your perfect seat across our international luxury multiplexes.
+          </p>
+          <div class="hero-cta-row hero-animate-4">
+            <a href="showtimes.html" class="btn btn-primary btn-lg">Book Tickets</a>
+            <a href="products.html" class="btn btn-outline btn-lg" style="color:#FFFFFF;border-color:rgba(255,255,255,0.45);">Explore Movies</a>
+          </div>
+          <div class="hero-featured-strip hero-animate-4">
+            <span class="badge badge-gold">Featured Tonight</span>
+            <strong>On the Hunt</strong>
+            <span style="color:rgba(255,255,255,0.82);">8.8 (Sample) &bull; Action / Thriller &bull; 2h 12m</span>
+            <a href="movie-details.html?movie=on-the-hunt" style="color:var(--red-accent);font-weight:700;">View Details &rarr;</a>
+          </div>
+        </div>
+
+        <div class="hero-slanted-trio hero-animate-3" aria-label="Featured Cinema Spaces">
+          <div class="hero-slanted-card">
+            <img src="images/image-1.png" alt="Cinevex Flagship IMAX Auditorium">
+            <div class="hero-slanted-overlay"></div>
+            <span class="hero-slanted-label">IMAX Laser</span>
+          </div>
+          <div class="hero-slanted-card">
+            <img src="images/image-39.png" alt="Crystal chandelier Gold Class cinema foyer">
+            <div class="hero-slanted-overlay"></div>
+            <span class="hero-slanted-label">Gold Class Foyer</span>
+          </div>
+          <div class="hero-slanted-card">
+            <img src="images/image-40.png" alt="Warm marble and brass multiplex concourse">
+            <div class="hero-slanted-overlay"></div>
+            <span class="hero-slanted-label">Luxury Concourse</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: NOW SHOWING (6 PORTRAIT MOVIE CARDS) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">In Theatres Today</span>
+          <h2 class="section-title">Now Showing</h2>
+          <p class="section-subtitle">Select from our current slate of high-octane blockbusters, sci-fi epics, and gripping thrillers in 2D, 3D, and IMAX.</p>
+        </div>
+        <a href="products.html" class="btn btn-outline">View All Movies</a>
+      </div>
+
+      <div class="grid-6 stagger-grid">
+        <!-- 1. Bullet Horizon -->
+        <article class="card tilt-card reveal">
+          <div class="card-media ratio-poster">
+            <img src="images/image-86.png" alt="Bullet Horizon action sci-fi movie poster">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">IMAX / 2D</span>
+              <span class="badge badge-gold">8.7 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Bullet Horizon</h3>
+            <div class="card-meta"><span>Action / Sci-Fi</span><span>&bull;</span><span>English</span><span>&bull;</span><span>2h 18m</span></div>
+            <p class="card-desc">A rogue courier races across a neon megacity on an armored superbike to deliver a quantum key.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=bullet-horizon" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="bullet-horizon" data-book-title="Bullet Horizon">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Singularity -->
+        <article class="card tilt-card reveal">
+          <div class="card-media ratio-poster">
+            <img src="images/image-87.png" alt="Singularity sci-fi drama movie poster" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">4K Laser / IMAX</span>
+              <span class="badge badge-gold">9.1 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Singularity</h3>
+            <div class="card-meta"><span>Sci-Fi / Drama</span><span>&bull;</span><span>English</span><span>&bull;</span><span>2h 24m</span></div>
+            <p class="card-desc">When the first sentient neural core awakens, humanity faces a defining philosophical crossroads.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=singularity" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="singularity" data-book-title="Singularity">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Secret in Their Eyes -->
+        <article class="card tilt-card reveal">
+          <div class="card-media ratio-poster">
+            <img src="images/image-88.png" alt="Secret in Their Eyes mystery thriller movie poster" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">Atmos / 2D</span>
+              <span class="badge badge-gold">8.4 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Secret in Their Eyes</h3>
+            <div class="card-meta"><span>Mystery / Thriller</span><span>&bull;</span><span>English</span><span>&bull;</span><span>1h 58m</span></div>
+            <p class="card-desc">A retired investigator reopens a cold case after uncovering a hidden photograph in a cinema archive.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=secret-in-their-eyes" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="secret-in-their-eyes" data-book-title="Secret in Their Eyes">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. 2067 -->
+        <article class="card tilt-card reveal">
+          <div class="card-media ratio-poster">
+            <img src="images/image-89.png" alt="2067 sci-fi adventure movie poster" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">IMAX / 3D</span>
+              <span class="badge badge-gold">8.2 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">2067</h3>
+            <div class="card-meta"><span>Sci-Fi / Adventure</span><span>&bull;</span><span>English</span><span>&bull;</span><span>2h 06m</span></div>
+            <p class="card-desc">A lone tunnel worker is catapulted 400 years forward to uncover the truth behind a message from tomorrow.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=2067" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="2067" data-book-title="2067">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Raging Fire -->
+        <article class="card tilt-card reveal">
+          <div class="card-media ratio-poster">
+            <img src="images/image-90.png" alt="Raging Fire action crime movie poster" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">Atmos / 2D</span>
+              <span class="badge badge-gold">8.9 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Raging Fire</h3>
+            <div class="card-meta"><span>Action / Crime</span><span>&bull;</span><span>Cantonese</span><span>&bull;</span><span>2h 08m</span></div>
+            <p class="card-desc">An upright tactical commander confronts a brilliant former protégé returning with merciless vengeance.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=raging-fire" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="raging-fire" data-book-title="Raging Fire">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Rubikon -->
+        <article class="card tilt-card reveal">
+          <div class="card-media ratio-poster">
+            <img src="images/image-98.png" alt="Rubikon space survival sci-fi movie poster" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">IMAX / Atmos</span>
+              <span class="badge badge-gold">8.3 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Rubikon</h3>
+            <div class="card-meta"><span>Sci-Fi / Survival</span><span>&bull;</span><span>English</span><span>&bull;</span><span>1h 52m</span></div>
+            <p class="card-desc">Three orbital astronauts witness a toxic cloud engulf Earth and face an impossible moral dilemma.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=rubikon" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="rubikon" data-book-title="Rubikon">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: FEATURED MOVIE SPOTLIGHT -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div class="reveal" style="max-width:440px;margin-inline:auto;width:100%;">
+          <div class="card tilt-card">
+            <div class="card-media ratio-poster">
+              <img src="images/image-99.png" alt="On the Hunt featured thriller movie poster" loading="lazy">
+              <div class="card-overlay-badges">
+                <span class="badge badge-red">Spotlight Pick</span>
+                <span class="badge badge-gold">8.8 (Sample)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="section-eyebrow">Featured Movie Spotlight</span>
+          <h2 class="section-title" style="margin-bottom:14px;">On the Hunt</h2>
+          <div class="red-accent-bar" style="margin-bottom:20px;"></div>
+          <p class="card-desc" style="font-size:1.02rem;margin-bottom:20px;">
+            No warnings. No mercy. After a high-stakes convoy ambush leaves zero witnesses, a relentless operative teams up with a sharp-eyed federal agent to dismantle an international syndicate before dawn.
+          </p>
+          <div class="grid-2" style="gap:14px;margin-bottom:26px;">
+            <div style="padding:14px;border-radius:12px;background:var(--bg-card);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.78rem;">Cast &amp; Crew</div>
+              <strong style="font-size:0.92rem;">Til Schweiger, Cam Gigandet, Stefanie Martini</strong>
+            </div>
+            <div style="padding:14px;border-radius:12px;background:var(--bg-card);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.78rem;">Genre &amp; Runtime</div>
+              <strong style="font-size:0.92rem;">Action / Thriller &bull; 2h 12m &bull; Now Playing</strong>
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <button type="button" class="btn btn-outline" data-trailer-title="On the Hunt">Watch Trailer</button>
+            <a href="showtimes.html" class="btn btn-primary" data-book-movie="on-the-hunt" data-book-title="On the Hunt">Book Tickets Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: EXPLORE SHOWTIMES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Live Showtime Finder</span>
+          <h2 class="section-title">Explore Showtimes</h2>
+          <p class="section-subtitle">Pick your movie, date, and multiplex location, then jump straight into interactive seat selection.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="align-items:stretch;">
+        <div class="card reveal" style="padding:26px;justify-content:space-between;height:100%;">
+          <div class="form-group">
+            <label class="form-label" for="homeMovieSelect">Select Movie</label>
+            <select id="homeMovieSelect" class="form-control">
+              <option value="bullet-horizon">Bullet Horizon (IMAX / 2D)</option>
+              <option value="singularity">Singularity (4K Laser / IMAX)</option>
+              <option value="secret-in-their-eyes">Secret in Their Eyes (Dolby Atmos)</option>
+              <option value="2067">2067 (IMAX / 3D)</option>
+              <option value="raging-fire">Raging Fire (Dolby Atmos)</option>
+              <option value="rubikon">Rubikon (IMAX / Atmos)</option>
+              <option value="on-the-hunt">On the Hunt (IMAX / 2D)</option>
+            </select>
+          </div>
+          <div class="grid-2" style="gap:14px;">
+            <div class="form-group">
+              <label class="form-label" for="homeDateSelect">Select Date</label>
+              <input type="date" id="homeDateSelect" class="form-control" value="2026-11-20">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="homeTheatreSelect">Select Theatre</label>
+              <select id="homeTheatreSelect" class="form-control">
+                <option value="Cinevex Grand Atrium Flagship">Cinevex Grand Atrium</option>
+                <option value="Cinevex Westquay Luxe">Cinevex Westquay Luxe</option>
+                <option value="Cinevex Ultra Screens">Cinevex Ultra Screens</option>
+              </select>
+            </div>
+          </div>
+          <div style="margin-bottom:18px;">
+            <div class="form-label" style="margin-bottom:8px;">Available Showtimes (IMAX &amp; Dolby Atmos)</div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;" id="homeShowtimeBtns">
+              <button type="button" class="btn btn-outline btn-sm home-time-btn" data-time="10:30 AM">10:30 AM &bull; 68 seats</button>
+              <button type="button" class="btn btn-outline btn-sm home-time-btn" data-time="01:45 PM">01:45 PM &bull; 52 seats</button>
+              <button type="button" class="btn btn-primary btn-sm home-time-btn" data-time="07:15 PM">07:15 PM &bull; 34 seats</button>
+              <button type="button" class="btn btn-outline btn-sm home-time-btn" data-time="10:00 PM">10:00 PM &bull; 49 seats</button>
+            </div>
+          </div>
+          <a href="seat-selection.html" id="homeContinueSeats" class="btn btn-primary" style="width:100%;">Continue to Seat Selection &rarr;</a>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-85.png" alt="Interactive digital showtime and seat selection interface preview" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Real-Time Seat Availability &amp; Format Selection</h3>
+            <p class="card-desc">Choose between Regular, Premium, Heated Recliners, and Couple Loungers with instant digital QR pass delivery.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: PREMIUM CINEMA EXPERIENCE (6 CARDS) -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">World-Class Engineering</span>
+          <h2 class="section-title">Premium Cinema Experience</h2>
+          <p class="section-subtitle">Every auditorium is custom-engineered for razor-sharp laser projection, spatial audio, and ergonomic luxury.</p>
+        </div>
+        <a href="services.html" class="btn btn-outline">Explore All Services</a>
+      </div>
+
+      <div class="grid-4 stagger-grid">
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-31.png" alt="Curved giant IMAX screen auditorium" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">IMAX Laser Experience</h3>
+            <p class="card-desc">Floor-to-ceiling curved screens with dual 4K laser projection and heart-pounding precision acoustics.</p>
+            <div class="card-actions"><a href="services.html" class="btn btn-ghost btn-sm">Explore IMAX Service &rarr;</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-32.png" alt="Dolby Atmos 360-degree spatial sound auditorium" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Dolby Atmos 360&deg; Sound</h3>
+            <p class="card-desc">Up to 64 independent speaker channels placing every whisper, raindrop, and explosion around you.</p>
+            <div class="card-actions"><a href="services.html" class="btn btn-ghost btn-sm">Explore Sound Service &rarr;</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-29.png" alt="Luxury black leather motorized cinema recliners" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Luxury Recliner Suites</h3>
+            <p class="card-desc">Plush motorized leather loungers with individual swivel tables, USB charging, and generous legroom.</p>
+            <div class="card-actions"><a href="services.html" class="btn btn-ghost btn-sm">Explore VIP Seating &rarr;</a></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-36.png" alt="Family-friendly 3D ocean adventure screening" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Family-Friendly 3D Screens</h3>
+            <p class="card-desc">Bright, crystal-clear 3D immersion with tuned volume levels and booster seating for younger moviegoers.</p>
+            <div class="card-actions"><a href="services.html" class="btn btn-ghost btn-sm">Explore 3D Screens &rarr;</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: UPCOMING MOVIES (4 CARDS) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Advance Release Calendar</span>
+          <h2 class="section-title">Upcoming Movies</h2>
+          <p class="section-subtitle">Set release alerts for the most anticipated 2026 premieres, sagas, and global festival hits.</p>
+        </div>
+        <a href="coming-soon.html" class="btn btn-outline">Full Coming Soon Slate</a>
+      </div>
+
+      <div class="grid-4 stagger-grid">
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-20.png" alt="Coming 2026 blockbuster poster wall featuring Wuthering Heights, The Devil Wears Prada 2, The Bride, and The Odyssey" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge badge-red" style="align-self:flex-start;">2026 Slate</span>
+            <h3 class="card-title">The Odyssey &amp; 2026 Premieres</h3>
+            <p class="card-desc">From epic mythology to iconic sequels—reserve opening-night IMAX alerts early.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-notify-title="2026 Blockbuster Slate">Notify Me</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-10.png" alt="Illuminated multiplex poster display wall of upcoming releases" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge badge-gold" style="align-self:flex-start;">Spring / Summer</span>
+            <h3 class="card-title">Spring &amp; Summer Releases</h3>
+            <p class="card-desc">Animated family adventures, supernatural thrillers, and high-energy comedies arriving soon.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-notify-title="Spring & Summer Releases">Notify Me</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-14.png" alt="Sci-fi saga illuminated poster collection wall" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge badge-red" style="align-self:flex-start;">Special Marathon</span>
+            <h3 class="card-title">Galactic Saga Marathons</h3>
+            <p class="card-desc">Remastered 4K Laser double-features and midnight fan events with collector memorabilia.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-notify-title="Galactic Saga Marathons">Notify Me</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-19.png" alt="Multiplex exterior Now Showing and upcoming anime poster cases" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="badge badge-gold" style="align-self:flex-start;">Global &amp; Anime</span>
+            <h3 class="card-title">International &amp; Anime</h3>
+            <p class="card-desc">Subtitled and dubbed theatrical premieres from Tokyo, Mumbai, Seoul, and Europe.</p>
+            <div class="card-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-notify-title="International & Anime Premieres">Notify Me</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7: FOOD & BEVERAGES (SPLIT-CARD CAROUSEL) -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Cinema Dining &amp; Concessions</span>
+          <h2 class="section-title">Food &amp; Beverages</h2>
+          <p class="section-subtitle">Pre-order freshly popped butter popcorn, loaded nachos, and chef-crafted combos to skip the lobby queue.</p>
+        </div>
+        <a href="food-beverages.html" class="btn btn-outline">Full Concessions Menu</a>
+      </div>
+
+      <div class="food-carousel-wrap reveal" id="foodCarousel">
+        <button type="button" class="food-carousel-arrow prev" id="foodPrevBtn" aria-label="Previous food item">&lsaquo;</button>
+        <button type="button" class="food-carousel-arrow next" id="foodNextBtn" aria-label="Next food item">&rsaquo;</button>
+
+        <!-- Slide 1 -->
+        <article class="food-split-slide active">
+          <div class="food-split-media">
+            <img src="images/image-54.png" alt="Classic red-striped cinema butter popcorn tub" loading="lazy">
+          </div>
+          <div class="food-split-body">
+            <span class="badge badge-gold">Cinema Classic &bull; $8.50</span>
+            <h3 class="food-split-title">Signature Butter Popcorn</h3>
+            <p class="food-split-desc">Warm, crisp gourmet kernels layered with clarified golden cinema butter—popped fresh every 15 minutes.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
+              <button type="button" class="btn btn-primary" data-add-food="Signature Butter Popcorn" data-food-price="8.50">Add to Order &rarr;</button>
+              <a href="food-beverages.html" class="btn btn-outline">Explore Menu</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 2 -->
+        <article class="food-split-slide">
+          <div class="food-split-media">
+            <img src="images/image-56.png" alt="Popcorn, cheesy jalapeño nachos, and chilled soda combo tray" loading="lazy">
+          </div>
+          <div class="food-split-body">
+            <span class="badge badge-red">Best Seller Combo &bull; $16.90</span>
+            <h3 class="food-split-title">Nachos &amp; Popcorn Combo</h3>
+            <p class="food-split-desc">Large butter popcorn paired with warm cheddar jalapeño nachos and an ice-cold fountain beverage.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
+              <button type="button" class="btn btn-primary" data-add-food="Nachos & Popcorn Combo" data-food-price="16.90">Add to Order &rarr;</button>
+              <a href="food-beverages.html" class="btn btn-outline">Explore Menu</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 3 -->
+        <article class="food-split-slide">
+          <div class="food-split-media">
+            <img src="images/image-55.png" alt="VIP dine-in gourmet burger, fries, nachos, and popcorn feast" loading="lazy">
+          </div>
+          <div class="food-split-body">
+            <span class="badge badge-gold">VIP Suite Feast &bull; $28.00</span>
+            <h3 class="food-split-title">VIP Dine-In Feast</h3>
+            <p class="food-split-desc">Artisanal brioche burger, seasoned fries, loaded nachos, popcorn, and craft soda delivered to your recliner.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
+              <button type="button" class="btn btn-primary" data-add-food="VIP Dine-In Feast" data-food-price="28.00">Add to Order &rarr;</button>
+              <a href="food-beverages.html" class="btn btn-outline">Explore Menu</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Slide 4 -->
+        <article class="food-split-slide">
+          <div class="food-split-media">
+            <img src="images/image-60.png" alt="Lounge sliders, crispy wings, and artisanal mocktails" loading="lazy">
+          </div>
+          <div class="food-split-body">
+            <span class="badge badge-red">Lounge Selection &bull; $24.50</span>
+            <h3 class="food-split-title">Lounge Bites &amp; Mocktails</h3>
+            <p class="food-split-desc">Trio of gourmet sliders, glazed crispy wings, and botanical citrus spritzers crafted for VIP lounges.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:4px;">
+              <button type="button" class="btn btn-primary" data-add-food="Lounge Bites & Mocktails" data-food-price="24.50">Add to Order &rarr;</button>
+              <a href="food-beverages.html" class="btn btn-outline">Explore Menu</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="food-carousel-dots" role="tablist" aria-label="Select Food Combo">
+          <button type="button" class="food-dot-pill active" data-food-slide="0">Butter Popcorn</button>
+          <button type="button" class="food-dot-pill" data-food-slide="1">Nachos Combo</button>
+          <button type="button" class="food-dot-pill" data-food-slide="2">VIP Dine-In Feast</button>
+          <button type="button" class="food-dot-pill" data-food-slide="3">Lounge Bites</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8: SPECIAL OFFERS (VERTICAL TAB SHOWCASE) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Exclusive Value</span>
+          <h2 class="section-title">Special Offers &amp; Passes</h2>
+          <p class="section-subtitle">Save on weekday screenings, date-night bundles, and family matinees with Aurelia Rewards.</p>
+        </div>
+        <a href="offers.html" class="btn btn-outline">View All Offers</a>
+      </div>
+
+      <div class="offers-showcase reveal" id="offersShowcase">
+        <div class="offers-tab-list" role="tablist" aria-label="Special Offers Categories">
+          <button type="button" class="offers-tab-btn active" data-offer-tab="0">
+            <span>Date Night Duo</span>
+            <span class="tab-arrow">&rarr;</span>
+          </button>
+          <button type="button" class="offers-tab-btn" data-offer-tab="1">
+            <span>Weekday Squad Pass</span>
+            <span class="tab-arrow">&rarr;</span>
+          </button>
+          <button type="button" class="offers-tab-btn" data-offer-tab="2">
+            <span>Family &amp; Friends</span>
+            <span class="tab-arrow">&rarr;</span>
+          </button>
+          <button type="button" class="offers-tab-btn" data-offer-tab="3">
+            <span>Early Bird Matinee</span>
+            <span class="tab-arrow">&rarr;</span>
+          </button>
+        </div>
+
+        <div class="offers-stage">
+          <article class="offers-panel active">
+            <img src="images/image-50.png" alt="Couple exchanging cinema tickets with popcorn and drinks" loading="lazy">
+            <div class="offers-panel-overlay">
+              <div>
+                <span class="badge badge-red">Save 20% &bull; Fridays</span>
+                <h3>Date Night Duo Package</h3>
+                <p>Two Premium or Recliner tickets plus two popcorns and two soft drinks every Friday evening.</p>
+              </div>
+              <a href="offers.html" class="btn btn-primary btn-sm">Explore Offer &rarr;</a>
+            </div>
+          </article>
+
+          <article class="offers-panel">
+            <img src="images/image-63.png" alt="Friends laughing together in cinema seats with popcorn" loading="lazy">
+            <div class="offers-panel-overlay">
+              <div>
+                <span class="badge badge-gold">Tue &amp; Wed Special</span>
+                <h3>Weekday Squad Pass</h3>
+                <p>Book 4+ tickets for any Tuesday or Wednesday 2D/Atmos show and unlock flat group pricing.</p>
+              </div>
+              <a href="offers.html" class="btn btn-primary btn-sm">Explore Offer &rarr;</a>
+            </div>
+          </article>
+
+          <article class="offers-panel">
+            <img src="images/image-65.png" alt="Group of moviegoers enjoying snacks during screening" loading="lazy">
+            <div class="offers-panel-overlay">
+              <div>
+                <span class="badge badge-red">Weekend Deal</span>
+                <h3>Family &amp; Friends Bundle</h3>
+                <p>Complimentary snack upgrade when booking 4 weekend matinee seats together online.</p>
+              </div>
+              <a href="offers.html" class="btn btn-primary btn-sm">Explore Offer &rarr;</a>
+            </div>
+          </article>
+
+          <article class="offers-panel">
+            <img src="images/image-51.png" alt="Classic cinema admit-one ticket close-up" loading="lazy">
+            <div class="offers-panel-overlay">
+              <div>
+                <span class="badge badge-gold">Before 1 PM</span>
+                <h3>Early Bird Matinee 25% Off</h3>
+                <p>Enjoy morning screenings at 25% off standard ticket prices across all flagship locations.</p>
+              </div>
+              <a href="offers.html" class="btn btn-primary btn-sm">Explore Offer &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 9: CUSTOMER EXPERIENCE & SAMPLE STATS -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Moviegoer Reviews &amp; Theatre Specs (Sample)</span>
+          <h2 class="section-title">Why Moviegoers Love Cinevex</h2>
+        </div>
+        <span class="badge badge-neutral">Illustrative Sample Metrics</span>
+      </div>
+
+      <div class="grid-4 stagger-grid">
+        <div class="card reveal" style="padding:24px;">
+          <div class="kpi-value text-red">4K RGB</div>
+          <h3 class="card-title" style="margin-top:8px;">Dual Laser Clarity</h3>
+          <p class="card-desc">Calibrated daily for crisp HDR contrast and vivid cinematic color accuracy.</p>
+        </div>
+        <div class="card reveal" style="padding:24px;">
+          <div class="kpi-value text-gold">360&deg;</div>
+          <h3 class="card-title" style="margin-top:8px;">Dolby Atmos Arrays</h3>
+          <p class="card-desc">Precision overhead and surround acoustic mapping in every signature hall.</p>
+        </div>
+        <div class="card reveal" style="padding:24px;">
+          <div class="kpi-value">140&deg;</div>
+          <h3 class="card-title" style="margin-top:8px;">VIP Recline Angle</h3>
+          <p class="card-desc">Motorized footrests and plush lumbar support for effortless 3-hour epics.</p>
+        </div>
+        <div class="card reveal" style="padding:24px;">
+          <div class="kpi-value text-red">&lt; 30s</div>
+          <h3 class="card-title" style="margin-top:8px;">QR Express Entry</h3>
+          <p class="card-desc">Scan your mobile ticket at the auditorium gate—zero paper, zero queues.</p>
+        </div>
+      </div>
+
+      <div class="grid-2" style="margin-top:28px;">
+        <blockquote class="card reveal" style="padding:26px;">
+          <p class="card-desc" style="font-size:1rem;font-style:italic;margin-bottom:14px;">
+            "Sample Review: The IMAX Laser clarity paired with the heated recliner seats made our Friday night screening unforgettable. Pre-ordering nachos online saved us 15 minutes."
+          </p>
+          <footer class="text-muted" style="font-size:0.85rem;font-weight:700;">— Sample Guest Profile &bull; Downtown Flagship</footer>
+        </blockquote>
+        <blockquote class="card reveal" style="padding:26px;">
+          <p class="card-desc" style="font-size:1rem;font-style:italic;margin-bottom:14px;">
+            "Sample Review: Seat selection on mobile is effortless, and the Dolby Atmos sound in Hall 3 is the finest theatrical audio experience in the city."
+          </p>
+          <footer class="text-muted" style="font-size:0.85rem;font-weight:700;">— Sample Member Profile &bull; Westquay Luxe</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 10: FINAL BOOKING CTA -->
+  <section class="cta-banner">
+    <div class="cta-banner-bg">
+      <img src="images/image-79.png" alt="Crimson cinematic wave backdrop" loading="lazy">
+      <div class="cta-banner-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="cta-banner-content reveal">
+        <span class="badge badge-gold" style="margin-bottom:14px;">Reserve Your Night</span>
+        <h2>THE BIG SCREEN IS WAITING FOR YOU</h2>
+        <p>Pick your blockbuster, select your luxury recliner, and step into an unforgettable theatrical experience tonight.</p>
+        <a href="showtimes.html" class="btn btn-white btn-lg">BOOK YOUR MOVIE EXPERIENCE</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      let chosenTime = '07:15 PM';
+      document.querySelectorAll('.home-time-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.home-time-btn').forEach((b) => {
+            b.classList.remove('btn-primary');
+            b.classList.add('btn-outline');
+          });
+          btn.classList.remove('btn-outline');
+          btn.classList.add('btn-primary');
+          chosenTime = btn.getAttribute('data-time');
+        });
+      });
+
+      document.getElementById('homeContinueSeats')?.addEventListener('click', () => {
+        const sel = document.getElementById('homeMovieSelect');
+        const movieId = sel.value;
+        const movieTitle = sel.options[sel.selectedIndex].text.split(' (')[0];
+        const date = document.getElementById('homeDateSelect').value || '2026-11-20';
+        const theatre = document.getElementById('homeTheatreSelect').value;
+        window.CinevexBooking?.saveBooking({ movieId, movieTitle, date, theatre, time: chosenTime });
+      });
+
+      /* Food & Beverages Split-Card Carousel */
+      const slides = document.querySelectorAll('#foodCarousel .food-split-slide');
+      const dots = document.querySelectorAll('#foodCarousel .food-dot-pill');
+      let foodIdx = 0;
+
+      function showFoodSlide(next) {
+        if (!slides.length) return;
+        foodIdx = (next + slides.length) % slides.length;
+        slides.forEach((s, i) => s.classList.toggle('active', i === foodIdx));
+        dots.forEach((d, i) => d.classList.toggle('active', i === foodIdx));
+      }
+
+      document.getElementById('foodPrevBtn')?.addEventListener('click', () => showFoodSlide(foodIdx - 1));
+      document.getElementById('foodNextBtn')?.addEventListener('click', () => showFoodSlide(foodIdx + 1));
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => showFoodSlide(Number(dot.getAttribute('data-food-slide'))));
+      });
+
+      /* Special Offers Vertical Tab Showcase */
+      const offerTabs = document.querySelectorAll('#offersShowcase .offers-tab-btn');
+      const offerPanels = document.querySelectorAll('#offersShowcase .offers-panel');
+      offerTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const idx = Number(tab.getAttribute('data-offer-tab'));
+          offerTabs.forEach((t, i) => t.classList.toggle('active', i === idx));
+          offerPanels.forEach((p, i) => p.classList.toggle('active', i === idx));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

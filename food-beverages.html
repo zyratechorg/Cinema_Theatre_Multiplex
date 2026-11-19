@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food &amp; Beverages | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="images/image-94.png" alt="Freshly popped butter popcorn overflowing in dark cinema auditorium">
+      <div class="page-hero-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="badge badge-gold hero-animate-1">Cinema Concessions &amp; Lounge</span>
+        <h1 class="hero-animate-2">FRESH POPCORN, GOURMET BITES &amp; COMBOS</h1>
+        <p class="hero-animate-3">
+          Add snacks and beverages directly to your booking order—ready at express pickup or delivered straight to your VIP recliner.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU & LIVE CART -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-split-main">
+        <div class="grid-2" style="gap:20px;">
+          <article class="card reveal">
+            <div class="card-media ratio-landscape" style="background:radial-gradient(circle at center, rgba(217,35,50,0.28), #14141A 75%);display:grid;place-items:center;">
+              <svg width="160" height="120" viewBox="0 0 160 120" fill="none" aria-label="Caramel and Sea Salt Popcorn">
+                <g fill="#F6D57E" stroke="#C89232" stroke-width="1.4">
+                  <circle cx="64" cy="36" r="10"/><circle cx="80" cy="30" r="11"/><circle cx="96" cy="36" r="10"/>
+                  <circle cx="56" cy="44" r="8"/><circle cx="72" cy="42" r="9"/><circle cx="88" cy="42" r="9"/><circle cx="104" cy="44" r="8"/>
+                </g>
+                <path d="M52 46h56l-8 56H60z" fill="#FFFFFF" stroke="#D92332" stroke-width="2"/>
+                <path d="M58 46h9l-4 56h-8zM75.5 46h9l-1 56h-7zM93 46h9l-5 56h-8z" fill="#D92332"/>
+                <circle cx="48" cy="96" r="4" fill="#F6D57E"/><circle cx="112" cy="94" r="3.5" fill="#F6D57E"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="badge badge-red" style="align-self:flex-start;">Popcorn</span>
+              <h3 class="card-title">Caramel &amp; Sea Salt Popcorn</h3>
+              <p class="card-desc">Hand-glazed amber caramel kernels with flaky sea salt. <strong>$9.50</strong></p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-add-food="Caramel & Sea Salt Popcorn" data-food-price="9.50">Add to Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media ratio-landscape" style="background:radial-gradient(circle at center, rgba(214,179,106,0.26), #14141A 75%);display:grid;place-items:center;">
+              <svg width="160" height="120" viewBox="0 0 160 120" fill="none" aria-label="Loaded Truffle Cheese Nachos">
+                <path d="M36 74h88l-10 24H46z" fill="#2A2A34" stroke="#D6B36A" stroke-width="2"/>
+                <polygon points="50,74 66,44 82,74" fill="#F3B844" stroke="#C7871B" stroke-width="1.5"/>
+                <polygon points="72,74 90,40 108,74" fill="#F7C95C" stroke="#C7871B" stroke-width="1.5"/>
+                <polygon points="92,74 108,48 122,74" fill="#E8A938" stroke="#C7871B" stroke-width="1.5"/>
+                <path d="M58 64c6-4 10 4 16 0s10-5 18 0 12-3 18 2" stroke="#FFE17D" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="74" cy="60" r="3.5" fill="#2E9E5B"/><circle cx="96" cy="58" r="3.5" fill="#2E9E5B"/>
+                <circle cx="84" cy="67" r="3" fill="#D92332"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="badge badge-gold" style="align-self:flex-start;">Nachos</span>
+              <h3 class="card-title">Loaded Truffle Cheese Nachos</h3>
+              <p class="card-desc">Warm tortilla chips with aged cheddar sauce, jalapeños, and salsa. <strong>$11.00</strong></p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-add-food="Loaded Truffle Cheese Nachos" data-food-price="11.00">Add to Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media ratio-landscape" style="background:radial-gradient(circle at center, rgba(240,68,82,0.28), #14141A 75%);display:grid;place-items:center;">
+              <svg width="160" height="120" viewBox="0 0 160 120" fill="none" aria-label="Artisanal Citrus and Berry Fizz">
+                <path d="M88 22l12-8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                <path d="M78 44l10-22" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                <path d="M58 40h44l-6 62H64z" fill="rgba(240,68,82,0.85)" stroke="#FFFFFF" stroke-width="2"/>
+                <circle cx="102" cy="40" r="10" fill="#F6B93B" stroke="#FFFFFF" stroke-width="1.5"/>
+                <rect x="66" y="50" width="12" height="12" rx="2" fill="rgba(255,255,255,0.35)"/>
+                <rect x="82" y="56" width="11" height="11" rx="2" fill="rgba(255,255,255,0.35)"/>
+                <circle cx="74" cy="82" r="3" fill="#FFFFFF" opacity="0.6"/><circle cx="88" cy="76" r="2.5" fill="#FFFFFF" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="badge badge-red" style="align-self:flex-start;">Beverages</span>
+              <h3 class="card-title">Artisanal Citrus &amp; Berry Fizz</h3>
+              <p class="card-desc">Chilled sparkling blood-orange or wild-berry refresher. <strong>$6.50</strong></p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-add-food="Artisanal Citrus Fizz" data-food-price="6.50">Add to Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media ratio-landscape" style="background:radial-gradient(circle at center, rgba(217,35,50,0.24), #14141A 75%);display:grid;place-items:center;">
+              <svg width="160" height="120" viewBox="0 0 160 120" fill="none" aria-label="IMAX Ultimate Share Box">
+                <!-- Cup left -->
+                <path d="M26 52h22l-3 46H29z" fill="#D92332" stroke="#FFFFFF" stroke-width="1.5"/>
+                <path d="M24 52h26v-5H24z" fill="#FFFFFF"/><path d="M37 47l3-12" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+                <!-- Cup right -->
+                <path d="M112 52h22l-3 46h-16z" fill="#D92332" stroke="#FFFFFF" stroke-width="1.5"/>
+                <path d="M110 52h26v-5h-26z" fill="#FFFFFF"/><path d="M123 47l-3-12" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+                <!-- Center Popcorn -->
+                <g fill="#FFF1C9" stroke="#D6B36A" stroke-width="1.2">
+                  <circle cx="70" cy="36" r="8"/><circle cx="80" cy="32" r="9"/><circle cx="90" cy="36" r="8"/>
+                </g>
+                <path d="M58 44h44l-6 54H64z" fill="#FFFFFF" stroke="#D92332" stroke-width="1.8"/>
+                <path d="M64 44h7l-3 54h-6zM77 44h6l-1 54h-4zM89 44h7l-4 54h-6z" fill="#D92332"/>
+              </svg>
+            </div>
+            <div class="card-body">
+              <span class="badge badge-gold" style="align-self:flex-start;">Combo</span>
+              <h3 class="card-title">IMAX Ultimate Share Box</h3>
+              <p class="card-desc">Jumbo butter popcorn, loaded nachos, and two large soft drinks. <strong>$22.50</strong></p>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-add-food="IMAX Ultimate Share Box" data-food-price="22.50">Add to Order</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- LIVE CONCESSIONS ORDER SUMMARY -->
+        <aside class="card" style="padding:26px;">
+          <span class="section-eyebrow">Your Cinema Order</span>
+          <h2 style="font-size:1.35rem;margin-bottom:14px;">Concessions Cart</h2>
+          <div id="foodCartList" style="display:flex;flex-direction:column;gap:10px;margin-bottom:18px;"></div>
+          <div style="display:flex;justify-content:space-between;padding-top:12px;border-top:1px solid var(--border-subtle);margin-bottom:18px;font-size:1.05rem;">
+            <span>Subtotal</span>
+            <strong id="foodCartTotal" style="color:var(--red-accent);">$0.00</strong>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a href="seat-selection.html" class="btn btn-primary" style="width:100%;">Attach to Seat Booking &rarr;</a>
+            <button type="button" id="clearFoodBtn" class="btn btn-ghost btn-sm" style="width:100%;">Clear Concessions Cart</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      function renderCart() {
+        const list = document.getElementById('foodCartList');
+        const totalEl = document.getElementById('foodCartTotal');
+        const cart = window.CinevexBooking?.getFoodCart() || [];
+        if (!cart.length) {
+          list.innerHTML = '<p class="text-muted" style="font-size:0.9rem;">Your concessions cart is empty. Add items from the menu.</p>';
+          totalEl.textContent = '$0.00';
+          return;
+        }
+        let sum = 0;
+        list.innerHTML = cart.map((item) => {
+          const line = item.price * item.qty;
+          sum += line;
+          return `<div style="display:flex;justify-content:space-between;font-size:0.9rem;"><span>${item.qty}x ${item.name}</span><strong>$${line.toFixed(2)}</strong></div>`;
+        }).join('');
+        totalEl.textContent = `$${sum.toFixed(2)}`;
+      }
+      renderCart();
+      document.addEventListener('cinevex:cart-updated', renderCart);
+      document.getElementById('clearFoodBtn')?.addEventListener('click', () => {
+        window.CinevexBooking?.clearFoodCart();
+        window.CinevexUI?.toast('Concessions cart cleared.');
+      });
+    });
+  </script>
+</body>
+</html>

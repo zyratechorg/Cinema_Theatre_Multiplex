@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seat Selection &amp; Demo Payment | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <section class="section" style="padding-top:44px;">
+    <div class="container">
+      <div class="booking-stepper">
+        <span class="step-pill done">1. Movie</span>
+        <span class="step-pill done">2. Theatre</span>
+        <span class="step-pill done">3. Date &amp; Time</span>
+        <span class="step-pill active">4. Seat Selection</span>
+        <span class="step-pill active">5. Summary &amp; Demo Pay</span>
+        <span class="step-pill">6. QR Ticket</span>
+      </div>
+
+      <div class="section-header" style="margin-bottom:28px;">
+        <div>
+          <span class="section-eyebrow">Interactive Auditorium Map</span>
+          <h1 class="section-title">Choose Your Seats</h1>
+          <p class="section-subtitle">Rows A–B: Regular ($14) &bull; Rows C–D: Premium ($19) &bull; Row E: Heated Recliners ($26) &bull; Row F: Couple Loungers ($48)</p>
+        </div>
+        <a href="food-beverages.html" class="btn btn-outline btn-sm">+ Add Food &amp; Drinks</a>
+      </div>
+
+      <div class="grid-split-main">
+        <!-- LEFT: SEAT MAP -->
+        <div class="card" style="padding:26px;">
+          <div class="screen-arc">Screen This Way</div>
+          <div class="seat-grid-wrap">
+            <div id="seatMapGrid"></div>
+          </div>
+          <div class="seat-legend">
+            <span class="legend-item"><span class="legend-swatch"></span> Available</span>
+            <span class="legend-item"><span class="legend-swatch selected"></span> Selected</span>
+            <span class="legend-item"><span class="legend-swatch occupied"></span> Occupied</span>
+            <span class="legend-item"><span class="legend-swatch unavailable"></span> Unavailable</span>
+          </div>
+        </div>
+
+        <!-- RIGHT: ORDER SUMMARY & DEMO PAYMENT -->
+        <div class="card" style="padding:26px;">
+          <span class="badge badge-gold" style="align-self:flex-start;margin-bottom:10px;">Demo Booking Flow</span>
+          <h2 style="font-size:1.35rem;margin-bottom:16px;">Order Summary</h2>
+
+          <div style="display:flex;flex-direction:column;gap:10px;font-size:0.92rem;padding-bottom:16px;border-bottom:1px solid var(--border-subtle);margin-bottom:18px;">
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Movie</span><strong id="summaryMovie">-</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Theatre</span><strong id="summaryTheatre" style="text-align:end;">-</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Showtime</span><strong id="summaryDateTime">-</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Format</span><strong id="summaryFormat">-</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Selected Seats</span><strong id="summarySeats" style="color:var(--red-accent);">None selected</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Ticket Subtotal</span><strong id="summaryTicketPrice">$0.00</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Food &amp; Drinks</span><strong id="summaryFoodPrice">$0.00</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;"><span class="text-muted">Taxes &amp; Fees (12%)</span><strong id="summaryFees">$0.00</strong></div>
+            <div style="display:flex;justify-content:space-between;gap:12px;font-size:1.15rem;padding-top:8px;"><span>Total Amount</span><strong id="summaryTotal" style="color:var(--red-accent);">$0.00</strong></div>
+          </div>
+
+          <form id="demoPaymentForm">
+            <h3 style="font-size:1.05rem;margin-bottom:12px;">Demo Payment Options</h3>
+            <p class="text-muted" style="font-size:0.8rem;margin-bottom:14px;">
+              Note: No real payment gateway is connected. Submitting generates a sample demo booking confirmation.
+            </p>
+            <div class="form-group">
+              <label class="form-label" for="payMethod">Payment Method (Demo)</label>
+              <select id="payMethod" class="form-control">
+                <option value="card">Demo Credit / Debit Card</option>
+                <option value="wallet">Demo Digital Wallet / UPI</option>
+                <option value="rewards">Aurelia Rewards Points (Demo)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="payName">Guest Full Name</label>
+              <input type="text" id="payName" class="form-control" placeholder="Alex Morgan" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="payEmail">Email for Demo QR Pass</label>
+              <input type="email" id="payEmail" class="form-control" placeholder="alex@example.com" required>
+            </div>
+            <button type="submit" id="proceedPaymentBtn" class="btn btn-primary btn-lg" style="width:100%;" disabled>Complete Demo Booking</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEAT TIER & MOBILE UI REFERENCE (2 CARDS) -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-84.png" alt="Three-screen mobile seat selection and QR pass interface" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Mobile-Synced Seat Map</h3>
+            <p class="card-desc">Every seat tier—from Regular to Heated Recliners and Couple Loungers—updates in real time across web and mobile.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-82.png" alt="Mobile seat selection and order summary UI mockup" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Transparent Fare Breakdown</h3>
+            <p class="card-desc">Clear ticket, concession, and convenience fee breakdowns with zero hidden surprises at checkout.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/seat-selection.js"></script>
+  <script src="assets/js/navigation.js"></script>
+</body>
+</html>

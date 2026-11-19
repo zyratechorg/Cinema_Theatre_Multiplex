@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Details | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="images/image-45.png" alt="Multiplex digital movie poster wall with guests exploring showtimes">
+      <div class="page-hero-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="badge badge-red hero-animate-1" id="mdStatus">Now Showing</span>
+        <h1 class="hero-animate-2" id="mdTitle">On the Hunt</h1>
+        <p class="hero-animate-3" id="mdMeta">Action / Thriller &bull; English &bull; 2h 12m &bull; 8.8 (Sample)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-split-main">
+        <div class="card reveal" style="max-width:420px;width:100%;margin-inline:auto;">
+          <div class="card-media ratio-poster">
+            <img id="mdPoster" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Movie poster">
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="section-eyebrow">Synopsis &amp; Production</span>
+          <h2 class="section-title" id="mdHeading" style="margin-bottom:14px;">On the Hunt</h2>
+          <div class="red-accent-bar" style="margin-bottom:18px;"></div>
+          <p class="card-desc" id="mdSynopsis" style="font-size:1.05rem;margin-bottom:22px;"></p>
+
+          <div class="grid-2" style="gap:14px;margin-bottom:24px;">
+            <div style="padding:16px;border-radius:12px;background:var(--bg-card);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.8rem;">Director</div>
+              <strong id="mdDirector">-</strong>
+            </div>
+            <div style="padding:16px;border-radius:12px;background:var(--bg-card);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.8rem;">Starring</div>
+              <strong id="mdCast">-</strong>
+            </div>
+          </div>
+
+          <div style="margin-bottom:24px;">
+            <div class="text-muted" style="font-size:0.84rem;margin-bottom:8px;">Available Formats</div>
+            <div id="mdFormats" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <button type="button" id="mdTrailerBtn" class="btn btn-outline" data-trailer-title="On the Hunt">Watch Trailer</button>
+            <a href="showtimes.html" id="mdBookBtn" class="btn btn-primary btn-lg">Book Tickets Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('movie') || 'on-the-hunt';
+      const movies = window.CINEVEX_DATA?.movies || [];
+      const m = movies.find((item) => item.id === id) || movies[movies.length - 1];
+      if (!m) return;
+
+      document.title = `${m.title} | Cinevex Multiplex`;
+      document.getElementById('mdStatus').textContent = m.status;
+      document.getElementById('mdTitle').textContent = m.title;
+      document.getElementById('mdHeading').textContent = m.title;
+      document.getElementById('mdMeta').textContent = `${m.genre} • ${m.language} • ${m.duration} • ${m.rating}`;
+      document.getElementById('mdPoster').src = m.poster;
+      document.getElementById('mdPoster').alt = `${m.title} movie poster`;
+      document.getElementById('mdSynopsis').textContent = m.synopsis;
+      document.getElementById('mdDirector').textContent = m.director;
+      document.getElementById('mdCast').textContent = m.cast;
+      document.getElementById('mdFormats').innerHTML = m.formats.map((f) => `<span class="badge badge-red">${f}</span>`).join('');
+      document.getElementById('mdTrailerBtn').setAttribute('data-trailer-title', m.title);
+      const bookBtn = document.getElementById('mdBookBtn');
+      bookBtn.setAttribute('data-book-movie', m.id);
+      bookBtn.setAttribute('data-book-title', m.title);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moviegoer Dashboard | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <link rel="stylesheet" href="assets/css/dashboard.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body data-no-chrome="true">
+
+  <div class="dash-shell">
+    <!-- DASHBOARD SIDEBAR -->
+    <aside class="dash-sidebar" aria-label="Dashboard Sidebar">
+      <a href="index.html" class="brand-logo">
+        <span style="display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;flex-shrink:0;" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="30" r="24" fill="#D92332"/>
+            <g transform="rotate(-14 19 26)"><rect x="9" y="21" width="17" height="19" rx="2" fill="#18181F"/><path d="M9 17l17-3v4l-17 3z" fill="#18181F"/><path d="M12 16.5l3-.5-1.5 3.5-3 .5zM18 15.5l3-.5-1.5 3.5-3 .5z" fill="#FFFFFF"/></g>
+            <g><circle cx="45" cy="33" r="11" fill="#C4C4CE" stroke="#22222A" stroke-width="1.5"/><circle cx="45" cy="33" r="3" fill="#22222A"/><circle cx="45" cy="26" r="2.3" fill="#22222A"/><circle cx="45" cy="40" r="2.3" fill="#22222A"/><circle cx="38.5" cy="33" r="2.3" fill="#22222A"/><circle cx="51.5" cy="33" r="2.3" fill="#22222A"/></g>
+            <g fill="#FFF1C9" stroke="#E5B95C" stroke-width="0.9"><circle cx="26" cy="21" r="4"/><circle cx="32" cy="18" r="4.5"/><circle cx="38" cy="21" r="4"/><circle cx="29" cy="24" r="3.8"/><circle cx="35" cy="24" r="3.8"/></g>
+            <path d="M21 25h22l-3 24H24z" fill="#FFFFFF" stroke="#D92332" stroke-width="1"/><path d="M23.5 25h4l-1.5 24h-3zM30.5 25h3l-.5 24h-2zM36.5 25h4l-2 24h-3z" fill="#D92332"/>
+            <path d="M6 45c8 6 18 7 26 4s18-2 26 2l-2 6c-8-4-16-4-24-1s-18 2-26-5z" fill="#F04452" stroke="#5E0710" stroke-width="1"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">CINEVEX</span>
+          <span class="brand-sub">MEMBER HUB</span>
+        </span>
+      </a>
+
+      <nav class="dash-nav">
+        <button type="button" class="dash-nav-btn active" data-dash-tab="overview">Overview &amp; Rewards</button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="bookings">Upcoming &amp; Past Bookings</button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="tickets">Digital QR Tickets</button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="offers">Active Offers</button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="favourites">Favourite Movies</button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="notifications">Notification Centre</button>
+        <button type="button" class="dash-nav-btn" data-dash-tab="settings">Profile Settings</button>
+      </nav>
+
+      <div style="margin-top:auto;padding-top:16px;border-top:1px solid var(--border-subtle);display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;justify-content:center;gap:12px;">
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Theme"></button>
+          <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL/LTR"></button>
+        </div>
+        <a href="showtimes.html" class="btn btn-primary btn-sm" style="width:100%;">Book New Tickets</a>
+        <a href="index.html" class="btn btn-ghost btn-sm" style="width:100%;">Logout</a>
+      </div>
+    </aside>
+
+    <!-- DASHBOARD MAIN -->
+    <div class="dash-main">
+      <header class="dash-topbar">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <button type="button" class="icon-btn dash-mobile-toggle" data-dash-menu aria-label="Toggle Dashboard Menu">&#9776;</button>
+          <div>
+            <strong style="font-size:1.05rem;">Welcome back, Alex</strong>
+            <div class="text-muted" style="font-size:0.78rem;">Aurelia Gold Tier &bull; 2,450 Loyalty Points</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="dash-content">
+        <!-- OVERVIEW TAB -->
+        <section class="dash-tab-section active" data-dash-section="overview">
+          <!-- MOVI EGOER HUB: BOOK TICKETS, VIEW BOOKINGS & TRACK OFFERS -->
+          <div class="dash-panel" style="margin-bottom:24px;border-top:3px solid var(--red-primary);">
+            <div style="margin-bottom:18px;">
+              <span class="badge badge-gold" style="margin-bottom:8px;">Moviegoer Hub</span>
+              <h2 style="font-size:1.35rem;">Book Tickets, View Bookings &amp; Track Offers</h2>
+              <p class="text-muted" style="font-size:0.86rem;">Everything you need to plan your next screening, access your QR passes, and claim member discounts.</p>
+            </div>
+            <div class="dash-hub-grid">
+              <div class="dash-hub-tile">
+                <div>
+                  <span class="badge badge-red" style="margin-bottom:8px;">01 &bull; Ticketing</span>
+                  <h3 style="font-size:1.05rem;margin-bottom:4px;">Book Movie Tickets</h3>
+                  <p class="text-muted" style="font-size:0.84rem;">Pick a movie, choose IMAX or Dolby Atmos, and reserve your recliner seats.</p>
+                </div>
+                <a href="showtimes.html" class="btn btn-primary btn-sm">Book Tickets &rarr;</a>
+              </div>
+
+              <div class="dash-hub-tile">
+                <div>
+                  <span class="badge badge-gold" style="margin-bottom:8px;">02 &bull; Passes</span>
+                  <h3 style="font-size:1.05rem;margin-bottom:4px;">View Your Bookings</h3>
+                  <p class="text-muted" style="font-size:0.84rem;">Inspect upcoming screenings, seat numbers, and scan-ready digital QR passes.</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-jump-tab="bookings">View Bookings &rarr;</button>
+              </div>
+
+              <div class="dash-hub-tile">
+                <div>
+                  <span class="badge badge-red" style="margin-bottom:8px;">03 &bull; Rewards</span>
+                  <h3 style="font-size:1.05rem;margin-bottom:4px;">Track Offers &amp; Points</h3>
+                  <p class="text-muted" style="font-size:0.84rem;">Monitor your 2,450 loyalty points, active GOLD15 dining perks, and upgrades.</p>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" data-jump-tab="offers">Track Offers &rarr;</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="dash-kpi-grid" style="margin-bottom:24px;">
+            <div class="kpi-card">
+              <div class="kpi-label">Loyalty Points (Sample)</div>
+              <div class="kpi-value text-gold">2,450</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Upcoming Screenings</div>
+              <div class="kpi-value text-red">2</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Movies Watched (2026)</div>
+              <div class="kpi-value">14</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Active Member Offers</div>
+              <div class="kpi-value">4</div>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="dash-panel">
+              <h2 style="font-size:1.2rem;margin-bottom:6px;">Monthly Cinema Activity (Sample)</h2>
+              <p class="text-muted" style="font-size:0.84rem;margin-bottom:16px;">Tickets &amp; loyalty points earned over the past 6 months.</p>
+              <div class="bar-chart">
+                <div class="bar-col"><div class="bar-fill" style="height:45%;"></div><span class="bar-label">Jun</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height:70%;"></div><span class="bar-label">Jul</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height:55%;"></div><span class="bar-label">Aug</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height:88%;"></div><span class="bar-label">Sep</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height:64%;"></div><span class="bar-label">Oct</span></div>
+                <div class="bar-col"><div class="bar-fill" style="height:95%;"></div><span class="bar-label">Nov</span></div>
+              </div>
+            </div>
+
+            <div class="dash-panel">
+              <h2 style="font-size:1.2rem;margin-bottom:14px;">Gold Tier Progress</h2>
+              <p class="card-desc" style="margin-bottom:16px;">You have unlocked <strong>82%</strong> of your annual Platinum Lounge Upgrade milestone.</p>
+              <div style="height:12px;border-radius:999px;background:var(--bg-elevated);overflow:hidden;margin-bottom:18px;">
+                <div style="width:82%;height:100%;background:linear-gradient(90deg, var(--red-primary), var(--gold-accent));"></div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:10px;font-size:0.88rem;">
+                <div style="display:flex;justify-content:space-between;"><span>15% Off Concessions</span><span class="badge badge-gold">Active</span></div>
+                <div style="display:flex;justify-content:space-between;"><span>48h Early Premiere Access</span><span class="badge badge-gold">Active</span></div>
+                <div style="display:flex;justify-content:space-between;"><span>Complimentary IMAX Upgrade</span><span class="badge badge-red">1 Available</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BOOKINGS TAB -->
+        <section class="dash-tab-section" data-dash-section="bookings">
+          <!-- Section 1: Upcoming & Active Bookings -->
+          <div class="dash-panel" style="margin-bottom:24px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
+              <div>
+                <h2 style="font-size:1.3rem;">Upcoming &amp; Active Bookings</h2>
+                <p class="text-muted" style="font-size:0.84rem;">Your active demo reservations and upcoming auditorium seats.</p>
+              </div>
+              <a href="showtimes.html" class="btn btn-primary btn-sm">+ Book New Screening</a>
+            </div>
+            <div id="dashBookingList" style="display:flex;flex-direction:column;gap:12px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+                <div>
+                  <strong>Singularity</strong> <span class="badge badge-red">IMAX</span>
+                  <div class="text-muted" style="font-size:0.84rem;margin-top:4px;">Cinevex Grand Atrium Flagship &bull; 2026-11-22 at 07:15 PM</div>
+                  <div class="text-muted" style="font-size:0.82rem;">Seats: E4 (recliner), E5 (recliner) &bull; Ref: CNV-720144 (Sample)</div>
+                </div>
+                <span class="badge badge-gold">Sample Pass</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Past Screening History -->
+          <div class="dash-panel">
+            <div style="border-radius:12px;overflow:hidden;height:200px;width:100%;margin-bottom:16px;border:1px solid var(--border-subtle);">
+              <img src="images/image-2.png" alt="Panoramic wrap-around multiplex auditorium with crimson velvet seating" style="width:100%;height:100%;object-fit:cover;object-position:center;">
+            </div>
+            <h2 style="font-size:1.3rem;margin-bottom:6px;">Past Screening History (Sample)</h2>
+            <p class="text-muted" style="font-size:0.84rem;margin-bottom:16px;">Completed visits and loyalty points earned from previous screenings.</p>
+            <div class="grid-2" style="gap:16px;">
+              <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+                <div>
+                  <strong>Raging Fire</strong> <span class="badge badge-neutral">Dolby Atmos</span>
+                  <div class="text-muted" style="font-size:0.82rem;margin-top:4px;">Cinevex Westquay Luxe &bull; Oct 18, 2026</div>
+                  <div class="text-muted" style="font-size:0.8rem;">Seats: D6, D7 &bull; +220 Points</div>
+                </div>
+                <a href="movie-details.html?movie=raging-fire" class="btn btn-outline btn-sm">Rebook</a>
+              </div>
+              <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+                <div>
+                  <strong>2067</strong> <span class="badge badge-neutral">RealD 3D</span>
+                  <div class="text-muted" style="font-size:0.82rem;margin-top:4px;">Cinevex Ultra Screens &bull; Sep 29, 2026</div>
+                  <div class="text-muted" style="font-size:0.8rem;">Seats: C4, C5 &bull; +180 Points</div>
+                </div>
+                <a href="movie-details.html?movie=2067" class="btn btn-outline btn-sm">Rebook</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- DIGITAL TICKETS TAB -->
+        <section class="dash-tab-section" data-dash-section="tickets">
+          <!-- Section 1: Active Digital QR Passes -->
+          <div class="grid-2" style="margin-bottom:24px;">
+            <div class="dash-panel" style="text-align:center;">
+              <span class="badge badge-gold" style="margin-bottom:12px;">Sample Digital QR Pass</span>
+              <h2 style="margin-bottom:8px;">Singularity — IMAX Laser</h2>
+              <p class="text-muted" style="margin-bottom:16px;">Hall 1 &bull; Seats E4, E5 &bull; Nov 22, 07:15 PM</p>
+              <svg width="140" height="140" viewBox="0 0 120 120" fill="none" style="background:#fff;padding:10px;border-radius:12px;margin-inline:auto;margin-bottom:12px;">
+                <rect x="8" y="8" width="32" height="32" stroke="#101014" stroke-width="6"/>
+                <rect x="18" y="18" width="12" height="12" fill="#D92332"/>
+                <rect x="80" y="8" width="32" height="32" stroke="#101014" stroke-width="6"/>
+                <rect x="90" y="18" width="12" height="12" fill="#101014"/>
+                <rect x="8" y="80" width="32" height="32" stroke="#101014" stroke-width="6"/>
+                <rect x="18" y="90" width="12" height="12" fill="#101014"/>
+                <rect x="52" y="48" width="16" height="16" fill="#D92332"/>
+              </svg>
+              <p class="text-muted" style="font-size:0.82rem;">Ref: CNV-720144 &bull; Gate A Express</p>
+            </div>
+
+            <div class="dash-panel" style="text-align:center;">
+              <span class="badge badge-red" style="margin-bottom:12px;">Sample Priority Pass</span>
+              <h2 style="margin-bottom:8px;">Bullet Horizon — Dolby Atmos</h2>
+              <p class="text-muted" style="margin-bottom:16px;">Hall 4 &bull; Seats F2 &bull; Nov 25, 09:30 PM</p>
+              <svg width="140" height="140" viewBox="0 0 120 120" fill="none" style="background:#fff;padding:10px;border-radius:12px;margin-inline:auto;margin-bottom:12px;">
+                <rect x="8" y="8" width="32" height="32" stroke="#101014" stroke-width="6"/>
+                <rect x="18" y="18" width="12" height="12" fill="#101014"/>
+                <rect x="80" y="8" width="32" height="32" stroke="#101014" stroke-width="6"/>
+                <rect x="90" y="18" width="12" height="12" fill="#D92332"/>
+                <rect x="8" y="80" width="32" height="32" stroke="#101014" stroke-width="6"/>
+                <rect x="18" y="90" width="12" height="12" fill="#101014"/>
+                <rect x="52" y="48" width="16" height="16" fill="#101014"/>
+              </svg>
+              <p class="text-muted" style="font-size:0.82rem;">Ref: CNV-809412 &bull; Couple Lounger</p>
+            </div>
+          </div>
+
+          <!-- Section 2: Gate Entry & Wallet Sync -->
+          <div class="dash-panel">
+            <h2 style="font-size:1.25rem;margin-bottom:10px;">Contactless Gate Entry &amp; Concessions Pickup</h2>
+            <p class="card-desc" style="margin-bottom:16px;">Arrive 15 minutes before showtime and scan your QR pass directly at the auditorium scanner—no printed paper required.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="booking-confirmation.html" class="btn btn-primary btn-sm">Open Full Ticket View</a>
+              <a href="food-beverages.html" class="btn btn-outline btn-sm">Pre-Order Snacks for This Pass</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ACTIVE OFFERS TAB -->
+        <section class="dash-tab-section" data-dash-section="offers">
+          <!-- Section 1: Active Member Discounts -->
+          <div class="grid-2" style="margin-bottom:24px;">
+            <div class="dash-panel">
+              <span class="badge badge-red">Code: GOLD15</span>
+              <h3 style="margin-top:10px;">15% Off Gourmet Concessions</h3>
+              <p class="card-desc" style="margin-top:6px;">Automatically applied to your food cart during online seat selection.</p>
+            </div>
+            <div class="dash-panel">
+              <span class="badge badge-gold">Birthday Perk</span>
+              <h3 style="margin-top:10px;">Complimentary IMAX Upgrade</h3>
+              <p class="card-desc" style="margin-top:6px;">Redeemable once per calendar year on any 2D-to-IMAX screening.</p>
+            </div>
+          </div>
+
+          <!-- Section 2: Redeemable Loyalty Rewards -->
+          <div class="dash-panel">
+            <h2 style="font-size:1.25rem;margin-bottom:6px;">Redeem Loyalty Points (2,450 pts Available)</h2>
+            <p class="text-muted" style="font-size:0.84rem;margin-bottom:16px;">Exchange your sample Aurelia Rewards balance for instant dining and seat upgrades.</p>
+            <div class="grid-2" style="gap:16px;">
+              <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+                <div>
+                  <strong>Large Signature Butter Popcorn</strong>
+                  <div class="text-muted" style="font-size:0.82rem;">500 Loyalty Points</div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" onclick="window.CinevexUI?.toast('Sample reward voucher added to your session.')">Redeem</button>
+              </div>
+              <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+                <div>
+                  <strong>VIP Heated Recliner Seat Upgrade</strong>
+                  <div class="text-muted" style="font-size:0.82rem;">950 Loyalty Points</div>
+                </div>
+                <button type="button" class="btn btn-outline btn-sm" onclick="window.CinevexUI?.toast('Sample seat upgrade voucher activated.')">Redeem</button>
+              </div>
+            </div>
+          </div>
+          <!-- Section 3: Live Offer & Rewards Tracking -->
+          <div class="dash-panel" style="margin-top:24px;border-top:3px solid var(--red-primary);">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
+              <div>
+                <h2 style="font-size:1.25rem;">Live Offer &amp; Screening Status Tracker</h2>
+                <p class="text-muted" style="font-size:0.84rem;">Real-time tracking for your active GOLD15 promo, loyalty milestone, and upcoming screening pass.</p>
+              </div>
+              <span class="live-pill"><span class="live-dot"></span> Live Tracking</span>
+            </div>
+
+            <div class="live-track-bar" aria-label="Live progress">
+              <div class="live-track-fill"></div>
+            </div>
+
+            <div class="live-track-steps">
+              <div class="live-step done">
+                <div class="live-step-head"><span class="live-step-dot"></span> Ticket &amp; Promo Applied</div>
+                <span class="text-muted" style="font-size:0.78rem;">GOLD15 active &bull; Ref CNV-720144</span>
+              </div>
+              <div class="live-step done">
+                <div class="live-step-head"><span class="live-step-dot"></span> QR Pass Synced</div>
+                <span class="text-muted" style="font-size:0.78rem;">Digital wallet ready for scan</span>
+              </div>
+              <div class="live-step active">
+                <div class="live-step-head"><span class="live-step-dot"></span> Concessions &amp; Lounge</div>
+                <span class="text-muted" style="font-size:0.78rem;">In-seat dining queued for E4, E5</span>
+              </div>
+              <div class="live-step">
+                <div class="live-step-head"><span class="live-step-dot"></span> Auditorium Gate Open</div>
+                <span class="text-muted" style="font-size:0.78rem;">Hall 1 IMAX &bull; Opens 07:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAVOURITES TAB -->
+        <section class="dash-tab-section" data-dash-section="favourites">
+          <!-- Section 1: Saved Now Showing Movies -->
+          <div class="grid-2" style="margin-bottom:24px;">
+            <div class="dash-panel">
+              <span class="badge badge-red">Now Showing</span>
+              <h3 style="margin-top:10px;">Bullet Horizon</h3>
+              <p class="text-muted">Action / Sci-Fi &bull; IMAX Laser &bull; 2h 18m</p>
+              <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+                <a href="movie-details.html?movie=bullet-horizon" class="btn btn-outline btn-sm">View Movie</a>
+                <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="bullet-horizon" data-book-title="Bullet Horizon">Book Tickets</a>
+              </div>
+            </div>
+            <div class="dash-panel">
+              <span class="badge badge-gold">Spotlight</span>
+              <h3 style="margin-top:10px;">On the Hunt</h3>
+              <p class="text-muted">Action / Thriller &bull; Dolby Atmos &bull; 2h 12m</p>
+              <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;">
+                <a href="movie-details.html?movie=on-the-hunt" class="btn btn-outline btn-sm">View Movie</a>
+                <a href="showtimes.html" class="btn btn-primary btn-sm" data-book-movie="on-the-hunt" data-book-title="On the Hunt">Book Tickets</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section 2: Upcoming Watchlist & Preferred Genres -->
+          <div class="dash-panel">
+            <h2 style="font-size:1.25rem;margin-bottom:8px;">Upcoming Watchlist &amp; Genre Preferences</h2>
+            <p class="text-muted" style="font-size:0.85rem;margin-bottom:16px;">Titles you follow will trigger advance premiere notifications when tickets open.</p>
+            <div class="genre-pill-group" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <span class="badge badge-red">Sci-Fi &amp; Cyberpunk</span>
+              <span class="badge badge-gold">IMAX Laser Exclusives</span>
+              <span class="badge badge-neutral">Action Thrillers</span>
+              <a href="coming-soon.html" class="btn btn-ghost btn-sm" style="margin-inline-start:auto;">Browse Coming Soon &rarr;</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- NOTIFICATIONS TAB -->
+        <section class="dash-tab-section" data-dash-section="notifications">
+          <!-- Section 1: Recent Alerts -->
+          <div class="dash-panel" style="display:flex;flex-direction:column;gap:12px;margin-bottom:24px;">
+            <h2 style="font-size:1.3rem;">Notification Centre</h2>
+            <div style="padding:14px;border-radius:10px;background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+              <strong>Advance IMAX Tickets Open</strong>
+              <p class="text-muted" style="font-size:0.85rem;margin-top:4px;">Early Gold Tier booking is now live for upcoming 2026 premieres.</p>
+            </div>
+            <div style="padding:14px;border-radius:10px;background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+              <strong>+150 Loyalty Points Credited (Sample)</strong>
+              <p class="text-muted" style="font-size:0.85rem;margin-top:4px;">Earned from your recent auditorium reservation.</p>
+            </div>
+          </div>
+
+          <!-- Section 2: Alert Channel Preferences -->
+          <div class="dash-panel">
+            <h2 style="font-size:1.25rem;margin-bottom:14px;">Alert Preferences</h2>
+            <div style="display:flex;flex-direction:column;gap:12px;font-size:0.92rem;">
+              <label style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:10px;background:var(--bg-elevated);cursor:pointer;">
+                <span>48-Hour Early Premiere Drops</span>
+                <input type="checkbox" checked>
+              </label>
+              <label style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:10px;background:var(--bg-elevated);cursor:pointer;">
+                <span>Member Dining &amp; Combo Discounts</span>
+                <input type="checkbox" checked>
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROFILE SETTINGS TAB -->
+        <section class="dash-tab-section" data-dash-section="settings">
+          <div class="grid-2" style="align-items:start;">
+            <!-- Section 1: Account & Theatre Preferences -->
+            <div class="dash-panel">
+              <h2 style="font-size:1.3rem;margin-bottom:16px;">Account &amp; Theatre Profile</h2>
+              <form id="dashProfileForm">
+                <div class="form-group">
+                  <label class="form-label" for="profName">Display Name</label>
+                  <input type="text" id="profName" class="form-control" value="Alex Morgan">
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="profTheatre">Preferred Home Theatre</label>
+                  <select id="profTheatre" class="form-control">
+                    <option>Cinevex Grand Atrium Flagship</option>
+                    <option>Cinevex Westquay Luxe</option>
+                    <option>Cinevex Ultra Screens</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Preferences</button>
+              </form>
+            </div>
+
+            <!-- Section 2: Seating & Accessibility Defaults -->
+            <div class="dash-panel">
+              <div style="border-radius:12px;overflow:hidden;aspect-ratio:16/9;margin-bottom:14px;border:1px solid var(--border-subtle);">
+                <img src="images/image-4.png" alt="Grand curved Cinevex auditorium" style="width:100%;height:100%;object-fit:cover;">
+              </div>
+              <h2 style="font-size:1.3rem;margin-bottom:14px;">Seating &amp; Format Defaults</h2>
+              <div class="form-group">
+                <label class="form-label" for="profSeatTier">Default Seat Tier</label>
+                <select id="profSeatTier" class="form-control">
+                  <option>VIP Heated Recliner</option>
+                  <option>Premium Center Row</option>
+                  <option>Couple Lounger</option>
+                  <option>Regular Auditorium Seat</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="profFormat">Preferred Screen Format</label>
+                <select id="profFormat" class="form-control">
+                  <option>IMAX Laser</option>
+                  <option>Dolby Atmos</option>
+                  <option>4K RGB Laser</option>
+                </select>
+              </div>
+              <button type="button" class="btn btn-outline" onclick="window.CinevexUI?.toast('Seating & format defaults updated.')">Update Defaults</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

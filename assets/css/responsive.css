@@ -1,0 +1,421 @@
+/* ==========================================================================
+   CINEVEX MULTIPLEX - STRICT RESPONSIVE ARCHITECTURE
+   Tested targets: 320, 360, 375, 390, 414, 430, 768, 820, 1024, 1280, 1366, 1440, 1600, 1920
+   ========================================================================== */
+
+/* Large Desktop (1280px - 1920px) */
+@media (max-width: 1240px) {
+  .nav-links {
+    gap: 2px;
+  }
+  .nav-link {
+    padding: 7px 8px;
+    font-size: 0.81rem;
+  }
+  .nav-dashboard-link {
+    padding: 7px 10px;
+    font-size: 0.8rem;
+  }
+  .btn-nav-book {
+    padding: 9px 14px;
+    font-size: 0.82rem;
+  }
+}
+
+/* Tablet Landscape & Below (<= 1080px, covers 1024px) */
+@media (max-width: 1080px) {
+  .nav-links,
+  .nav-desktop-only {
+    display: none !important;
+  }
+  .hamburger-btn {
+    display: inline-flex;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .grid-6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .hero-split-grid,
+  .hero-cine-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .hero-slanted-card {
+    height: 320px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+/* Tablet Portrait (768px - 820px) */
+@media (max-width: 840px) {
+  .section {
+    padding-block: 64px;
+  }
+  .container {
+    padding-inline: 20px;
+  }
+  .grid-split-main {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .booking-stepper {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+  .step-pill {
+    justify-content: center;
+    text-align: center;
+    padding: 9px 10px;
+    font-size: 0.8rem;
+  }
+  #homeShowtimeBtns {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: center;
+    gap: 10px;
+  }
+  #homeShowtimeBtns .home-time-btn {
+    width: 100%;
+    justify-content: center;
+  }
+  #bkDateFormatGrid {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+  #bkTimes {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 10px !important;
+  }
+  #bkTimes .bk-time {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+  .faq-split-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .food-split-slide {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+  .food-split-media {
+    aspect-ratio: 16 / 10;
+  }
+  .food-split-body {
+    padding: 26px 22px;
+  }
+  .offers-showcase {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .offers-tab-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .offers-tab-btn {
+    padding: 14px 16px;
+    font-size: 0.94rem;
+  }
+  .offers-stage {
+    height: 330px;
+  }
+  .timeline-wrap::before {
+    inset-inline-start: 21px;
+    left: auto;
+    transform: none;
+  }
+  .timeline-row {
+    grid-template-columns: 44px 1fr;
+    gap: 16px;
+  }
+  .timeline-node {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .timeline-row.is-left .timeline-card,
+  .timeline-row.is-right .timeline-card {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .gallery-mosaic {
+    grid-template-columns: 1fr;
+    padding-inline: 0;
+    gap: 16px;
+  }
+  .gallery-mosaic::before,
+  .gallery-mosaic::after {
+    display: none;
+  }
+  .gallery-slant-card,
+  .gallery-slant-card:hover,
+  [dir="rtl"] .gallery-slant-card,
+  [dir="rtl"] .gallery-slant-card:hover {
+    transform: none;
+    height: 220px !important;
+  }
+  .gallery-slant-card img,
+  .gallery-slant-card:hover img,
+  .gallery-slant-title,
+  [dir="rtl"] .gallery-slant-card img,
+  [dir="rtl"] .gallery-slant-title {
+    transform: none;
+  }
+  .infinity-stage {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .infinity-svg {
+    display: none;
+  }
+  .inf-node-card {
+    position: static;
+    transform: none !important;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: start;
+    gap: 14px;
+    padding: 14px 18px;
+  }
+  .glass-float-top,
+  .glass-float-bottom {
+    position: static;
+    margin-top: 12px;
+  }
+  .hero-cine,
+  .hero-split {
+    min-height: calc(100dvh - var(--nav-height));
+    padding-block: 40px;
+  }
+}
+
+/* Mobile (<= 600px, covers 430, 414, 390, 375, 360, 320) */
+@media (max-width: 600px) {
+  :root {
+    --nav-height: 68px;
+  }
+
+  .container {
+    padding-inline: 16px;
+  }
+
+  .section {
+    padding-block: 52px;
+  }
+
+  .section-header {
+    margin-bottom: 28px;
+    gap: 14px;
+  }
+
+  .grid-2,
+  .grid-4,
+  .grid-6 {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .booking-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .step-pill {
+    font-size: 0.76rem;
+    padding: 8px;
+  }
+
+  /* Compact 2-col for poster/compact grids when desired */
+  .grid-mobile-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    text-align: center;
+    justify-items: center;
+  }
+
+  .footer-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-grid .brand-logo,
+  .footer-grid div[style*="display:flex"] {
+    justify-content: center;
+  }
+
+  .footer-links {
+    align-items: center;
+  }
+
+  .footer-newsletter {
+    flex-direction: column;
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-cta-row .btn {
+    width: 100%;
+  }
+
+  .card-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-actions .btn,
+  div:has(> .btn):not(.card):not(.form-group):not(.nav-actions):not(.food-carousel-dots):not(.hero-cta-row):not(#homeShowtimeBtns):not(#bkTimes) > .btn {
+    width: 100%;
+    max-width: 320px;
+    justify-content: center;
+  }
+
+  div:has(> .btn):not(.card):not(.form-group):not(.nav-actions):not(.food-carousel-dots):not(.hero-cta-row):not(#homeShowtimeBtns):not(#bkTimes) {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100%;
+  }
+
+  .hero-featured-strip {
+    width: 100%;
+    padding: 12px 14px;
+    gap: 10px 14px;
+    font-size: 0.85rem;
+  }
+
+  .hero-slanted-trio {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding-inline: 0;
+  }
+
+  .hero-slanted-card,
+  .hero-slanted-card:nth-child(2),
+  .hero-slanted-card:hover,
+  [dir="rtl"] .hero-slanted-card,
+  [dir="rtl"] .hero-slanted-card:nth-child(2) {
+    transform: none;
+    height: 200px;
+    border-radius: 14px;
+  }
+
+  .hero-slanted-card img,
+  .hero-slanted-card:hover img,
+  .hero-slanted-label,
+  [dir="rtl"] .hero-slanted-card img,
+  [dir="rtl"] .hero-slanted-label {
+    transform: none;
+  }
+
+  .hero-slanted-label {
+    font-size: 0.92rem;
+    bottom: 14px;
+  }
+
+  .brand-name {
+    font-size: 1rem;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .rtl-btn {
+    width: auto;
+    padding-inline: 8px;
+    font-size: 0.7rem;
+  }
+
+  .auth-card {
+    padding: 26px 18px;
+  }
+
+  .modal-panel {
+    padding: 20px 16px;
+  }
+
+  .food-carousel-wrap {
+    padding-inline: 14px;
+  }
+
+  .food-carousel-arrow {
+    width: 38px;
+    height: 38px;
+    font-size: 1.05rem;
+    top: 32%;
+  }
+}
+
+/* Ultra-Small Mobile (320px - 420px) */
+@media (max-width: 420px) {
+  #homeShowtimeBtns {
+    grid-template-columns: 1fr;
+  }
+  #homeShowtimeBtns .home-time-btn {
+    max-width: 280px;
+    margin-inline: auto;
+  }
+}
+
+/* Ultra-Small Mobile (320px - 360px) */
+@media (max-width: 365px) {
+  .container {
+    padding-inline: 12px;
+  }
+  .brand-sub {
+    display: none;
+  }
+  .card-body {
+    padding: 15px;
+  }
+  .btn {
+    padding: 11px 18px;
+    font-size: 0.86rem;
+  }
+}

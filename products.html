@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Collection | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="images/image-11.png" alt="Warm illuminated cinema poster gallery corridor">
+      <div class="page-hero-scrim"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="badge badge-red hero-animate-1">Curated Movie Catalogue</span>
+        <h1 class="hero-animate-2">EXPLORE OUR COMPLETE MOVIE COLLECTION</h1>
+        <p class="hero-animate-3">
+          Filter across Now Showing, Upcoming Releases, Regional &amp; International Cinema (English, Hindi, Tamil, Telugu, Malayalam), and Premium Formats.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER BAR & COLLECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="card reveal" style="padding:22px;margin-bottom:34px;">
+        <div class="grid-4" style="gap:14px;">
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="colSearch">Search Title or Keyword</label>
+            <input type="search" id="colSearch" class="form-control" placeholder="Search action, sci-fi, biopic...">
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="colLang">Language</label>
+            <select id="colLang" class="form-control">
+              <option value="all">All Languages</option>
+              <option value="English">English</option>
+              <option value="Hindi">Hindi</option>
+              <option value="Tamil">Tamil</option>
+              <option value="Telugu">Telugu</option>
+              <option value="Malayalam">Malayalam</option>
+              <option value="International">International</option>
+            </select>
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="colFormat">Screen Format</label>
+            <select id="colFormat" class="form-control">
+              <option value="all">All Formats</option>
+              <option value="IMAX">IMAX Laser</option>
+              <option value="Dolby Atmos">Dolby Atmos</option>
+              <option value="3D">RealD 3D</option>
+              <option value="4K Laser">4K Laser</option>
+            </select>
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="colSort">Sort By</label>
+            <select id="colSort" class="form-control">
+              <option value="popular">Most Popular</option>
+              <option value="rating">Top Rated (Sample)</option>
+              <option value="title">Title A–Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 COLLECTION CARDS (CENTERED FLEX-GRID) -->
+      <style>
+        #collectionGrid {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 26px;
+        }
+        #collectionGrid .col-item {
+          flex: 0 1 calc((100% - 52px) / 3);
+          min-width: 280px;
+        }
+        @media (max-width: 1080px) {
+          #collectionGrid .col-item {
+            flex: 0 1 calc((100% - 26px) / 2);
+          }
+        }
+        @media (max-width: 640px) {
+          #collectionGrid .col-item {
+            flex: 0 1 100%;
+          }
+        }
+      </style>
+      <div id="collectionGrid">
+        <article class="card col-item" data-lang="English" data-format="IMAX" data-rating="8.9" data-title="Action & Epic Heroines">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-9.png" alt="Illuminated Mulan and Black Widow cinema poster gallery" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">IMAX / Atmos</span>
+              <span class="badge badge-gold">8.9 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Action &amp; Epic Heroines</h3>
+            <div class="card-meta"><span>Action / Adventure</span><span>&bull;</span><span>English</span><span>&bull;</span><span>2h 14m</span></div>
+            <p class="card-desc">High-stakes stunt spectacles and warrior epics presented in dual-laser IMAX clarity.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=bullet-horizon" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card col-item" data-lang="English" data-format="Dolby Atmos" data-rating="9.0" data-title="Music, Biopics & Heist Classics">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-12.png" alt="Bohemian Rhapsody and King of Thieves illuminated cinema gallery" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">Dolby Atmos</span>
+              <span class="badge badge-gold">9.0 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Music, Biopics &amp; Heist Classics</h3>
+            <div class="card-meta"><span>Biography / Drama</span><span>&bull;</span><span>English</span><span>&bull;</span><span>2h 15m</span></div>
+            <p class="card-desc">Concert-grade stadium acoustics for musical biopics and razor-sharp crime capers.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=secret-in-their-eyes" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card col-item" data-lang="Hindi" data-format="3D" data-rating="8.6" data-title="Family & Animated Adventures">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-13.png" alt="Regal illuminated family and animated movie poster corridor" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">3D / Family</span>
+              <span class="badge badge-gold">8.6 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Family &amp; Animated Adventures</h3>
+            <div class="card-meta"><span>Animation / Family</span><span>&bull;</span><span>English / Hindi</span><span>&bull;</span><span>1h 48m</span></div>
+            <p class="card-desc">Vibrant animated worlds and multi-language family hits with kid-friendly matinee sound.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=2067" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card col-item" data-lang="Tamil" data-format="4K Laser" data-rating="8.8" data-title="Vintage Spy & Noir Icons">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-15.png" alt="Classic James Bond and vintage cinema framed poster gallery" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">4K Laser</span>
+              <span class="badge badge-gold">8.8 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Vintage Spy &amp; Noir Icons</h3>
+            <div class="card-meta"><span>Espionage / Thriller</span><span>&bull;</span><span>English / Tamil</span><span>&bull;</span><span>2h 05m</span></div>
+            <p class="card-desc">Restored 4K espionage legends alongside regional Tamil &amp; Telugu thriller showcases.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=raging-fire" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card col-item" data-lang="Telugu" data-format="IMAX" data-rating="9.2" data-title="Cultural Phenomena Double-Features">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-17.png" alt="Framed Barbie and Oppenheimer double-feature cinema posters" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">IMAX / 4K</span>
+              <span class="badge badge-gold">9.2 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Cultural Phenomena Double-Features</h3>
+            <div class="card-meta"><span>Drama / Event Cinema</span><span>&bull;</span><span>English / Telugu</span><span>&bull;</span><span>2h 35m</span></div>
+            <p class="card-desc">Event-cinema marathons pairing visionary blockbusters with collector ticket keepsakes.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=singularity" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card col-item" data-lang="Malayalam" data-format="Dolby Atmos" data-rating="8.7" data-title="World Cinema & Arthouse Retrospective">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-18.png" alt="International and arthouse framed classic movie poster wall" loading="lazy">
+            <div class="card-overlay-badges">
+              <span class="badge badge-red">Atmos / Subtitled</span>
+              <span class="badge badge-gold">8.7 (Sample)</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">World Cinema &amp; Arthouse</h3>
+            <div class="card-meta"><span>World Cinema</span><span>&bull;</span><span>Malayalam / Intl</span><span>&bull;</span><span>2h 10m</span></div>
+            <p class="card-desc">Critically acclaimed Malayalam, European, and festival films presented with crisp subtitles.</p>
+            <div class="card-actions">
+              <a href="movie-details.html?movie=rubikon" class="btn btn-outline btn-sm">View Details</a>
+              <a href="showtimes.html" class="btn btn-primary btn-sm">Book Tickets</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: REGIONAL & LANGUAGE CINEMA HUBS (INTERACTIVE PILL SWITCHER) -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Browse Movies by Language</span>
+          <h2 class="section-title">Watch Movies in Your Preferred Language</h2>
+          <p class="section-subtitle">Select a language below to preview curated theatrical slates, subtitle availability, and flagship formats.</p>
+        </div>
+      </div>
+
+      <div class="food-carousel-dots" id="langHubTabs" style="margin-top:0;margin-bottom:26px;" role="tablist" aria-label="Select Language Hub">
+        <button type="button" class="food-dot-pill active" data-lang-hub="english">English</button>
+        <button type="button" class="food-dot-pill" data-lang-hub="hindi">Hindi</button>
+        <button type="button" class="food-dot-pill" data-lang-hub="tamil">Tamil</button>
+        <button type="button" class="food-dot-pill" data-lang-hub="telugu">Telugu</button>
+        <button type="button" class="food-dot-pill" data-lang-hub="malayalam">Malayalam</button>
+        <button type="button" class="food-dot-pill" data-lang-hub="international">International</button>
+      </div>
+
+      <div class="card reveal" style="padding:32px;max-width:960px;margin-inline:auto;border-top:3px solid var(--red-primary);">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <span class="badge badge-gold" id="langHubBadge">English Flagship Slate</span>
+            <h3 id="langHubTitle" style="font-size:1.55rem;margin-block:10px 10px;">Hollywood &amp; Global IMAX Tentpoles</h3>
+            <p id="langHubDesc" class="card-desc" style="margin-bottom:18px;">
+              Experience opening-night sci-fi epics, action thrillers, and prestige dramas in dual 4K laser IMAX and Dolby Atmos.
+            </p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <a href="showtimes.html" class="btn btn-primary btn-sm">Explore Showtimes &rarr;</a>
+              <a href="coming-soon.html" class="btn btn-outline btn-sm">Upcoming Releases</a>
+            </div>
+          </div>
+          <div class="grid-2" style="gap:12px;">
+            <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.78rem;">Primary Format</div>
+              <strong id="langHubFormat">IMAX Laser &amp; Atmos</strong>
+            </div>
+            <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.78rem;">Subtitles</div>
+              <strong id="langHubSubs">Closed Captions / CC</strong>
+            </div>
+            <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.78rem;">Daily Shows</div>
+              <strong id="langHubShows">18+ Screenings</strong>
+            </div>
+            <div style="padding:16px;border-radius:12px;background:var(--bg-elevated);border:1px solid var(--border-subtle);">
+              <div class="text-muted" style="font-size:0.78rem;">Featured Title</div>
+              <strong id="langHubFeatured">Bullet Horizon</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: SCREEN FORMAT & AUDIO COMPARISON MATRIX -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div>
+          <span class="section-eyebrow">Choose Your Format</span>
+          <h2 class="section-title">Compare Theatre Screens &amp; Sound Formats</h2>
+          <p class="section-subtitle">Compare projection luminance, spatial audio channels, and seating tiers before reserving your seats.</p>
+        </div>
+      </div>
+
+      <div class="card reveal" style="overflow-x:auto;">
+        <table style="width:100%;border-collapse:collapse;min-width:640px;text-align:start;">
+          <thead>
+            <tr style="background:var(--bg-elevated);border-bottom:1px solid var(--border-strong);">
+              <th style="padding:16px 20px;font-family:var(--font-display);">Format</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Projection</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Audio System</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Seating Tier</th>
+              <th style="padding:16px 20px;font-family:var(--font-display);">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border-subtle);">
+              <td style="padding:16px 20px;"><strong>IMAX With Laser</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">Dual 4K RGB Laser &bull; Expanded Ratio</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">12-Channel Precision Acoustic Array</td>
+              <td style="padding:16px 20px;"><span class="badge badge-red">VIP Recliners</span></td>
+              <td style="padding:16px 20px;"><a href="showtimes.html" class="btn btn-outline btn-sm">Book IMAX</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-subtle);">
+              <td style="padding:16px 20px;"><strong>Dolby Atmos Hall</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">4K HDR Laser &bull; High Contrast</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">64-Channel 360&deg; Overhead Audio</td>
+              <td style="padding:16px 20px;"><span class="badge badge-gold">Couple &amp; Recliner</span></td>
+              <td style="padding:16px 20px;"><a href="showtimes.html" class="btn btn-outline btn-sm">Book Atmos</a></td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-subtle);">
+              <td style="padding:16px 20px;"><strong>RealD 3D Depth</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">High-Luminance Polarized 3D</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">7.1 Digital Surround Sound</td>
+              <td style="padding:16px 20px;"><span class="badge badge-neutral">Premium &amp; Regular</span></td>
+              <td style="padding:16px 20px;"><a href="showtimes.html" class="btn btn-outline btn-sm">Book 3D</a></td>
+            </tr>
+            <tr>
+              <td style="padding:16px 20px;"><strong>2D Signature</strong></td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">4K Digital Laser Projection</td>
+              <td style="padding:16px 20px;color:var(--text-secondary);">7.1 Tuned Auditorium Acoustics</td>
+              <td style="padding:16px 20px;"><span class="badge badge-neutral">All Seat Tiers</span></td>
+              <td style="padding:16px 20px;"><a href="showtimes.html" class="btn btn-outline btn-sm">Book 2D</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const searchEl = document.getElementById('colSearch');
+      const langEl = document.getElementById('colLang');
+      const fmtEl = document.getElementById('colFormat');
+      const sortEl = document.getElementById('colSort');
+      const grid = document.getElementById('collectionGrid');
+      const items = Array.from(document.querySelectorAll('.col-item'));
+
+      function applyFilters() {
+        const q = searchEl.value.trim().toLowerCase();
+        const lang = langEl.value;
+        const fmt = fmtEl.value;
+        const sort = sortEl.value;
+
+        items.forEach((el) => {
+          const text = el.textContent.toLowerCase();
+          const matchQ = !q || text.includes(q);
+          const matchLang = lang === 'all' || text.includes(lang.toLowerCase());
+          const matchFmt = fmt === 'all' || text.includes(fmt.toLowerCase());
+          el.style.display = matchQ && matchLang && matchFmt ? '' : 'none';
+        });
+
+        const sorted = [...items].sort((a, b) => {
+          if (sort === 'rating') return Number(b.dataset.rating) - Number(a.dataset.rating);
+          if (sort === 'title') return a.dataset.title.localeCompare(b.dataset.title);
+          return 0;
+        });
+        sorted.forEach((el) => grid.appendChild(el));
+      }
+
+      [searchEl, langEl, fmtEl, sortEl].forEach((ctrl) => ctrl?.addEventListener('input', applyFilters));
+
+      /* Regional & Global Cinema Hub Switcher */
+      const HUBS = {
+        english: { badge: 'English Flagship Slate', title: 'Hollywood & Global IMAX Tentpoles', desc: 'Experience opening-night sci-fi epics, action thrillers, and prestige dramas in dual 4K laser IMAX and Dolby Atmos.', format: 'IMAX Laser & Atmos', subs: 'Closed Captions / CC', shows: '18+ Screenings', featured: 'Bullet Horizon' },
+        hindi: { badge: 'Hindi Cinema Hub', title: 'Bollywood Spectacles & Musical Dramas', desc: 'Celebrate vibrant musical blockbusters, family dramas, and festive releases with full Dolby Atmos acoustics.', format: 'Dolby Atmos & 2D', subs: 'English Subtitles', shows: '10+ Screenings', featured: 'Family Adventures' },
+        tamil: { badge: 'Tamil Cinema Hub', title: 'High-Octane Action & Mass Entertainers', desc: 'Opening-day fan shows, gripping crime thrillers, and sweeping period epics in crisp 4K Laser projection.', format: '4K Laser & Atmos', subs: 'English Subtitles', shows: '8+ Screenings', featured: 'Raging Fire' },
+        telugu: { badge: 'Telugu Cinema Hub', title: 'Pan-India Visual Epics & Event Cinema', desc: 'Larger-than-life mythological sagas and action spectacles engineered for giant curved IMAX screens.', format: 'IMAX & 4K Laser', subs: 'English Subtitles', shows: '8+ Screenings', featured: 'Singularity' },
+        malayalam: { badge: 'Malayalam Cinema Hub', title: 'Acclaimed Thrillers & Story-Driven Gems', desc: 'Critically celebrated investigations, atmospheric dramas, and grounded realism presented with crystal subtitles.', format: 'Dolby Atmos & 2D', subs: 'English Subtitles', shows: '6+ Screenings', featured: 'Secret in Their Eyes' },
+        international: { badge: 'World Cinema Hub', title: 'Festival Winners & Arthouse Premieres', desc: 'Curated European, East Asian, and Cannes-featured films screened in intimate boutique auditoriums.', format: '4K Laser Subtitled', subs: 'Dual Subtitles', shows: '6+ Screenings', featured: 'Rubikon' }
+      };
+
+      const hubTabs = document.querySelectorAll('#langHubTabs .food-dot-pill');
+      hubTabs.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const d = HUBS[btn.getAttribute('data-lang-hub')];
+          if (!d) return;
+          hubTabs.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById('langHubBadge').textContent = d.badge;
+          document.getElementById('langHubTitle').textContent = d.title;
+          document.getElementById('langHubDesc').textContent = d.desc;
+          document.getElementById('langHubFormat').textContent = d.format;
+          document.getElementById('langHubSubs').textContent = d.subs;
+          document.getElementById('langHubShows').textContent = d.shows;
+          document.getElementById('langHubFeatured').textContent = d.featured;
+        });
+      });
+    });
+  </script>
+</body>
+</html>

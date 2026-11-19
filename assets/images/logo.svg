@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgRed" x1="12" y1="6" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F04452"/>
+      <stop offset="55%" stop-color="#D92332"/>
+      <stop offset="100%" stop-color="#7A0B16"/>
+    </linearGradient>
+    <linearGradient id="ribbonRed" x1="6" y1="42" x2="58" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A91525"/>
+      <stop offset="50%" stop-color="#F04452"/>
+      <stop offset="100%" stop-color="#A91525"/>
+    </linearGradient>
+  </defs>
+  <!-- Red circular backdrop -->
+  <circle cx="32" cy="30" r="24" fill="url(#bgRed)"/>
+  <!-- Clapperboard (left) -->
+  <g transform="rotate(-14 19 26)">
+    <rect x="9" y="21" width="17" height="19" rx="2" fill="#18181F" stroke="#3A3A46" stroke-width="1.2"/>
+    <path d="M9 17l17-3v4l-17 3z" fill="#18181F"/>
+    <path d="M12 16.5l3-.5-1.5 3.5-3 .5zM18 15.5l3-.5-1.5 3.5-3 .5z" fill="#FFFFFF"/>
+  </g>
+  <!-- Film Reel (right) -->
+  <g>
+    <circle cx="45" cy="33" r="11" fill="#C4C4CE" stroke="#22222A" stroke-width="1.5"/>
+    <circle cx="45" cy="33" r="3" fill="#22222A"/>
+    <circle cx="45" cy="26" r="2.3" fill="#22222A"/>
+    <circle cx="45" cy="40" r="2.3" fill="#22222A"/>
+    <circle cx="38.5" cy="33" r="2.3" fill="#22222A"/>
+    <circle cx="51.5" cy="33" r="2.3" fill="#22222A"/>
+  </g>
+  <!-- Popcorn puffs -->
+  <g fill="#FFF1C9" stroke="#E5B95C" stroke-width="0.9">
+    <circle cx="26" cy="21" r="4"/>
+    <circle cx="32" cy="18" r="4.5"/>
+    <circle cx="38" cy="21" r="4"/>
+    <circle cx="29" cy="24" r="3.8"/>
+    <circle cx="35" cy="24" r="3.8"/>
+    <circle cx="23" cy="24" r="3.2"/>
+    <circle cx="41" cy="24" r="3"/>
+  </g>
+  <!-- Popcorn striped bucket -->
+  <path d="M21 25h22l-3 24H24z" fill="#FFFFFF" stroke="#D92332" stroke-width="1"/>
+  <path d="M23.5 25h4l-1.5 24h-3zM30.5 25h3l-.5 24h-2zM36.5 25h4l-2 24h-3z" fill="#D92332"/>
+  <!-- Flowing crimson filmstrip ribbon -->
+  <path d="M6 45c8 6 18 7 26 4s18-2 26 2l-2 6c-8-4-16-4-24-1s-18 2-26-5z" fill="url(#ribbonRed)" stroke="#5E0710" stroke-width="1"/>
+  <!-- Film sprocket holes -->
+  <g fill="#FFFFFF" opacity="0.88">
+    <rect x="11" y="47.5" width="2.2" height="1.6" rx="0.4"/>
+    <rect x="17" y="49.5" width="2.2" height="1.6" rx="0.4"/>
+    <rect x="23" y="50" width="2.2" height="1.6" rx="0.4"/>
+    <rect x="39" y="48.5" width="2.2" height="1.6" rx="0.4"/>
+    <rect x="45" y="49" width="2.2" height="1.6" rx="0.4"/>
+    <rect x="51" y="50.5" width="2.2" height="1.6" rx="0.4"/>
+  </g>
+</svg>

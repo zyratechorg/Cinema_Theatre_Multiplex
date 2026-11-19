@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Confirmation | Cinevex Multiplex</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/rtl.js"></script>
+</head>
+<body>
+
+  <section class="section" style="padding-top:48px;">
+    <div class="container" style="max-width:980px;">
+      <div class="booking-stepper">
+        <span class="step-pill done">1. Movie</span>
+        <span class="step-pill done">2. Theatre</span>
+        <span class="step-pill done">3. Date &amp; Time</span>
+        <span class="step-pill done">4. Seats</span>
+        <span class="step-pill done">5. Demo Checkout</span>
+        <span class="step-pill active">6. Digital QR Ticket</span>
+      </div>
+
+      <div class="card" style="padding:32px;margin-bottom:32px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--border-subtle);margin-bottom:24px;">
+          <div>
+            <span class="badge badge-gold">Demo Booking Confirmation (No Real Payment Processed)</span>
+            <h1 style="font-size:clamp(1.6rem,3vw,2.3rem);margin-top:10px;">Your Demo Digital Pass is Ready</h1>
+          </div>
+          <div style="text-align:end;">
+            <div class="text-muted" style="font-size:0.8rem;">Booking Reference</div>
+            <strong id="confRef" style="font-size:1.35rem;color:var(--red-accent);">CNV-849201</strong>
+          </div>
+        </div>
+
+        <div class="grid-2" style="align-items:center;">
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div><span class="text-muted">Movie:</span> <strong id="confMovie">Bullet Horizon</strong></div>
+            <div><span class="text-muted">Theatre:</span> <strong id="confTheatre">Cinevex Grand Atrium Flagship</strong></div>
+            <div><span class="text-muted">Date &amp; Time:</span> <strong id="confDateTime">2026-11-20 &bull; 07:15 PM</strong></div>
+            <div><span class="text-muted">Format:</span> <strong id="confFormat">IMAX</strong></div>
+            <div><span class="text-muted">Selected Seats:</span> <strong id="confSeats" style="color:var(--red-accent);">E4 (recliner), E5 (recliner)</strong></div>
+            <div><span class="text-muted">Demo Total:</span> <strong id="confTotal">$58.24</strong></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-top:14px;">
+              <button type="button" id="downloadTicketBtn" class="btn btn-primary" style="width:100%;padding-inline:16px;font-size:0.88rem;">Download Ticket</button>
+              <a href="my-bookings.html" class="btn btn-outline" style="width:100%;padding-inline:16px;font-size:0.88rem;">View My Bookings</a>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;border-radius:16px;background:var(--bg-elevated);border:1px solid var(--border-strong);text-align:center;">
+            <svg width="160" height="160" viewBox="0 0 120 120" fill="none" style="background:#fff;padding:12px;border-radius:12px;margin-bottom:12px;" aria-label="Sample QR Ticket Code">
+              <rect x="8" y="8" width="32" height="32" stroke="#101014" stroke-width="6"/>
+              <rect x="18" y="18" width="12" height="12" fill="#D92332"/>
+              <rect x="80" y="8" width="32" height="32" stroke="#101014" stroke-width="6"/>
+              <rect x="90" y="18" width="12" height="12" fill="#101014"/>
+              <rect x="8" y="80" width="32" height="32" stroke="#101014" stroke-width="6"/>
+              <rect x="18" y="90" width="12" height="12" fill="#101014"/>
+              <rect x="52" y="14" width="14" height="14" fill="#101014"/>
+              <rect x="52" y="48" width="16" height="16" fill="#D92332"/>
+              <rect x="76" y="54" width="14" height="14" fill="#101014"/>
+              <rect x="54" y="82" width="22" height="14" fill="#101014"/>
+              <rect x="88" y="82" width="20" height="26" fill="#101014"/>
+            </svg>
+            <strong>Scan at Auditorium Gate</strong>
+            <span class="text-muted" style="font-size:0.8rem;">Sample QR Pass for Demonstration</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-91.png" alt="Confirmed booking screen with digital QR pass" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Instant Pass Sync</h3>
+            <p class="card-desc">Your demo booking is saved locally in your browser so you can review it anytime in My Bookings or your Dashboard.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media ratio-landscape">
+            <img src="images/image-52.png" alt="Guest holding smartphone QR ticket at multiplex lobby" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Contactless Lobby Entry</h3>
+            <p class="card-desc">Proceed straight to your auditorium doors 15 minutes before showtime and scan your mobile QR code.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      let rec = null;
+      try {
+        rec = JSON.parse(localStorage.getItem('cinevex_last_confirmation') || 'null');
+      } catch {}
+      if (rec) {
+        document.getElementById('confRef').textContent = rec.ref;
+        document.getElementById('confMovie').textContent = rec.movieTitle;
+        document.getElementById('confTheatre').textContent = rec.theatre;
+        document.getElementById('confDateTime').textContent = `${rec.date} • ${rec.time}`;
+        document.getElementById('confFormat').textContent = rec.format;
+        document.getElementById('confSeats').textContent = rec.seats.join(', ');
+        document.getElementById('confTotal').textContent = `$${Number(rec.grandTotal).toFixed(2)}`;
+      }
+
+      document.getElementById('downloadTicketBtn')?.addEventListener('click', () => {
+        const ref = document.getElementById('confRef').textContent;
+        const txt = `CINEVEX MULTIPLEX - DEMO DIGITAL TICKET\nReference: ${ref}\nMovie: ${document.getElementById('confMovie').textContent}\nTheatre: ${document.getElementById('confTheatre').textContent}\nShowtime: ${document.getElementById('confDateTime').textContent}\nSeats: ${document.getElementById('confSeats').textContent}\nTotal: ${document.getElementById('confTotal').textContent}\n(Sample Demo Booking)`;
+        const blob = new Blob([txt], { type: 'text/plain' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = `${ref}-demo-ticket.txt`;
+        a.click();
+        window.CinevexUI?.toast('Demo ticket file downloaded.');
+      });
+    });
+  </script>
+</body>
+</html>
